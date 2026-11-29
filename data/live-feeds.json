@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:31:14.961304+00:00",
+  "updatedAt": "2026-11-29T02:47:41.573018+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#Earthquake",
+          "title": "#SurvivorSeries",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23Earthquake",
+          "url": "https://twitter.com/search?q=%23SurvivorSeries",
           "platform": "X/Twitter"
         },
         {
-          "title": "#GoBucks",
+          "title": "#WarGames",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23GoBucks",
+          "url": "https://twitter.com/search?q=%23WarGames",
           "platform": "X/Twitter"
         },
         {
-          "title": "#GoBlue",
+          "title": "#iufb",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23GoBlue",
+          "url": "https://twitter.com/search?q=%23iufb",
           "platform": "X/Twitter"
         },
         {
-          "title": "Ann Arbor",
+          "title": "Purdue",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Ann%20Arbor",
+          "url": "https://twitter.com/search?q=Purdue",
           "platform": "X/Twitter"
         },
         {
-          "title": "#JJ4ITALL",
+          "title": "Vesia",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23JJ4ITALL",
+          "url": "https://twitter.com/search?q=Vesia",
           "platform": "X/Twitter"
         }
       ],
@@ -56,52 +56,52 @@
       "status": "ok",
       "items": [
         {
-          "title": "magic vs wizards",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "gunner stockton",
+          "title": "kevin durant",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "harper murray",
+          "title": "laura rutledge",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "seiya suzuki",
+          "title": "myles turner",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "netanyahu",
-          "traffic": "200",
+          "title": "dune 3",
+          "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "is anthony davis playing tonight",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "georgia state football",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "what is golden week in fortnite",
-          "traffic": "5000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "usc band vandalism",
+          "title": "oilers vs kraken",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "suchitepequez - municipal",
+          "title": "anthony ferraris",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "adem bona",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "kentavious caldwell-pope",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "stone cold steve austin",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "kurt russell",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
