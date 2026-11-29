@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:29:29.980891+00:00",
+  "updatedAt": "2026-11-29T19:30:31.524649+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#Toonami",
+          "title": "#ARSMCI",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23Toonami",
+          "url": "https://twitter.com/search?q=%23ARSMCI",
           "platform": "X/Twitter"
         },
         {
-          "title": "#DonCheadleDay",
+          "title": "#Saints",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23DonCheadleDay",
+          "url": "https://twitter.com/search?q=%23Saints",
           "platform": "X/Twitter"
         },
         {
-          "title": "#iufb",
+          "title": "#Colts",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23iufb",
+          "url": "https://twitter.com/search?q=%23Colts",
           "platform": "X/Twitter"
         },
         {
-          "title": "Texas Tech",
+          "title": "Declan Doyle",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Texas%20Tech",
+          "url": "https://twitter.com/search?q=Declan%20Doyle",
           "platform": "X/Twitter"
         },
         {
-          "title": "Eugene",
+          "title": "Justice Hill",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Eugene",
+          "url": "https://twitter.com/search?q=Justice%20Hill",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "everton vs liverpool",
+          "title": "justin jefferson",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "nvidia stock price prediction 2030",
+          "title": "braelon allen",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "jumanji open world",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "real sociedad vs sevilla",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "real sociedad - sevilla",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "arvell reese",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "brenton strange",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "allegiant air new routes 2027",
-          "traffic": "100",
+          "title": "flood watch",
+          "traffic": "50000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "wind advisory",
-          "traffic": "2000",
+          "title": "como - juventus",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "taylor sheridan",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "immigration",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "reacher neagley spin off series",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "michigan lottery",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "pakistan a vs sri lanka a",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "beach hazards statement",
-          "traffic": "100",
+          "title": "isaiah likely",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
