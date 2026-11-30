@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T01:46:59.318329+00:00",
+  "updatedAt": "2026-11-30T11:02:56.267018+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#FTTB",
+          "title": "#justinsoci",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23FTTB",
+          "url": "https://twitter.com/search?q=%23justinsoci",
           "platform": "X/Twitter"
         },
         {
-          "title": "#RaiseHail",
+          "title": "#TheGildedAge",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23RaiseHail",
+          "url": "https://twitter.com/search?q=%23TheGildedAge",
           "platform": "X/Twitter"
         },
         {
-          "title": "#SEAvsSF",
+          "title": "#CyberMonday",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SEAvsSF",
+          "url": "https://twitter.com/search?q=%23CyberMonday",
           "platform": "X/Twitter"
         },
         {
-          "title": "Cardinals",
+          "title": "Padres",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Cardinals",
+          "url": "https://twitter.com/search?q=Padres",
           "platform": "X/Twitter"
         },
         {
-          "title": "Trent Williams",
+          "title": "Trent",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Trent%20Williams",
+          "url": "https://twitter.com/search?q=Trent",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "maxx crosby",
+          "title": "jacksonville weather",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "scottie barnes",
+          "title": "gta 6 update",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "luis romo",
-          "traffic": "500",
+          "title": "cranston car dealership tire theft",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "jordan poole",
-          "traffic": "500",
+          "title": "russia ukraine war",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "mason graham",
-          "traffic": "500",
+          "title": "camille lamb",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "todd monken",
-          "traffic": "500",
+          "title": "youth soccer",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "deshaun watson",
-          "traffic": "5000",
+          "title": "kids soccer",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "jared verse",
-          "traffic": "1000",
+          "title": "gale warning",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "carson schwesinger",
-          "traffic": "2000",
+          "title": "swimming facility",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "grant delpit",
-          "traffic": "500",
+          "title": "swimming competition",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
