@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:02:56.267018+00:00",
+  "updatedAt": "2026-12-01T00:13:13.741638+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#justinsoci",
+          "title": "#CapCutGPTPlugin",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23justinsoci",
+          "url": "https://twitter.com/search?q=%23CapCutGPTPlugin",
           "platform": "X/Twitter"
         },
         {
-          "title": "#TheGildedAge",
+          "title": "#tylertakeover",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23TheGildedAge",
+          "url": "https://twitter.com/search?q=%23tylertakeover",
           "platform": "X/Twitter"
         },
         {
-          "title": "#CyberMonday",
+          "title": "#GivingTuesday",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23CyberMonday",
+          "url": "https://twitter.com/search?q=%23GivingTuesday",
           "platform": "X/Twitter"
         },
         {
-          "title": "Padres",
+          "title": "Star Wars",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Padres",
+          "url": "https://twitter.com/search?q=Star%20Wars",
           "platform": "X/Twitter"
         },
         {
-          "title": "Trent",
+          "title": "South Sudan",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Trent",
+          "url": "https://twitter.com/search?q=South%20Sudan",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "jacksonville weather",
+          "title": "rivian r1t",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "thunder vs nets",
+          "traffic": "10000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "blackhawks vs jets",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "supreme court",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "flyers vs maple leafs",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "ramon laureano",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "gta 6 update",
+          "title": "chicago",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "cranston car dealership tire theft",
-          "traffic": "100",
+          "title": "bryce young",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "russia ukraine war",
-          "traffic": "200",
+          "title": "ms rachel",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "camille lamb",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "youth soccer",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "kids soccer",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "gale warning",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "swimming facility",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "swimming competition",
-          "traffic": "200",
+          "title": "hurricanes vs rangers",
+          "traffic": "5000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
