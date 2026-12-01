@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:13:13.741638+00:00",
+  "updatedAt": "2026-12-01T16:25:45.510604+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#CapCutGPTPlugin",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23CapCutGPTPlugin",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "#tylertakeover",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23tylertakeover",
-          "platform": "X/Twitter"
-        },
-        {
           "title": "#GivingTuesday",
           "metric": "Trend",
           "url": "https://twitter.com/search?q=%23GivingTuesday",
           "platform": "X/Twitter"
         },
         {
-          "title": "Star Wars",
+          "title": "#DMDCHARITYDAY26",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Star%20Wars",
+          "url": "https://twitter.com/search?q=%23DMDCHARITYDAY26",
           "platform": "X/Twitter"
         },
         {
-          "title": "South Sudan",
+          "title": "#LaDSBrainwashesUnderageGirls",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=South%20Sudan",
+          "url": "https://twitter.com/search?q=%23LaDSBrainwashesUnderageGirls",
+          "platform": "X/Twitter"
+        },
+        {
+          "title": "#北京立即彻查上海叠纸饭圈乱象",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=%23%E5%8C%97%E4%BA%AC%E7%AB%8B%E5%8D%B3%E5%BD%BB%E6%9F%A5%E4%B8%8A%E6%B5%B7%E5%8F%A0%E7%BA%B8%E9%A5%AD%E5%9C%88%E4%B9%B1%E8%B1%A1",
+          "platform": "X/Twitter"
+        },
+        {
+          "title": "#WorldAIDSDay",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=%23WorldAIDSDay",
           "platform": "X/Twitter"
         }
       ],
@@ -56,52 +56,52 @@
       "status": "ok",
       "items": [
         {
-          "title": "rivian r1t",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "thunder vs nets",
-          "traffic": "10000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "blackhawks vs jets",
+          "title": "azerbaijan",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "supreme court",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "flyers vs maple leafs",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "ramon laureano",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "chicago",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "bryce young",
+          "title": "wow forever world server is down",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "ms rachel",
+          "title": "nintendo zelda ocarina of time",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "fútbol club barcelona",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "hurricanes vs rangers",
+          "title": "chuck schumer",
+          "traffic": "20000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "inheritance",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "antavious lane",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "kyle kennedy",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "christopher walken",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "netanyahu",
           "traffic": "5000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
