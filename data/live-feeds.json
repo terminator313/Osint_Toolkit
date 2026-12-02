@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T16:25:45.510604+00:00",
+  "updatedAt": "2026-12-02T14:00:21.070192+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#GivingTuesday",
+          "title": "#SpotifyWrapped",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23GivingTuesday",
+          "url": "https://twitter.com/search?q=%23SpotifyWrapped",
           "platform": "X/Twitter"
         },
         {
-          "title": "#DMDCHARITYDAY26",
+          "title": "#ANTup",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23DMDCHARITYDAY26",
+          "url": "https://twitter.com/search?q=%23ANTup",
           "platform": "X/Twitter"
         },
         {
-          "title": "#LaDSBrainwashesUnderageGirls",
+          "title": "#NSD27",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23LaDSBrainwashesUnderageGirls",
+          "url": "https://twitter.com/search?q=%23NSD27",
           "platform": "X/Twitter"
         },
         {
-          "title": "#北京立即彻查上海叠纸饭圈乱象",
+          "title": "#NatureWill",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23%E5%8C%97%E4%BA%AC%E7%AB%8B%E5%8D%B3%E5%BD%BB%E6%9F%A5%E4%B8%8A%E6%B5%B7%E5%8F%A0%E7%BA%B8%E9%A5%AD%E5%9C%88%E4%B9%B1%E8%B1%A1",
+          "url": "https://twitter.com/search?q=%23NatureWill",
           "platform": "X/Twitter"
         },
         {
-          "title": "#WorldAIDSDay",
+          "title": "Natura-1",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23WorldAIDSDay",
+          "url": "https://twitter.com/search?q=Natura-1",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "azerbaijan",
+          "title": "aaron rodgers mike mccarthy steelers",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "marcus fakatou",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "tomorrowland",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "scotland",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "rivals",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "ea sports fc",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "bowl projections 2026",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "country music",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "wow forever world server is down",
-          "traffic": "500",
+          "title": "working families tax cuts charitable deduction",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "nintendo zelda ocarina of time",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "fútbol club barcelona",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "chuck schumer",
-          "traffic": "20000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "inheritance",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "antavious lane",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "kyle kennedy",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "christopher walken",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "netanyahu",
-          "traffic": "5000",
+          "title": "supreme court ar 15",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
