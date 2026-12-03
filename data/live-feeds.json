@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:00:21.070192+00:00",
+  "updatedAt": "2026-12-03T16:44:50.039086+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#SpotifyWrapped",
+          "title": "#HappyBirthdayJin",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SpotifyWrapped",
+          "url": "https://twitter.com/search?q=%23HappyBirthdayJin",
           "platform": "X/Twitter"
         },
         {
-          "title": "#ANTup",
+          "title": "#OurBelovedJinDay",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23ANTup",
+          "url": "https://twitter.com/search?q=%23OurBelovedJinDay",
           "platform": "X/Twitter"
         },
         {
-          "title": "#NSD27",
+          "title": "#WorldwideHandsomeJin",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23NSD27",
+          "url": "https://twitter.com/search?q=%23WorldwideHandsomeJin",
           "platform": "X/Twitter"
         },
         {
-          "title": "#NatureWill",
+          "title": "#ThursdayVibes",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23NatureWill",
+          "url": "https://twitter.com/search?q=%23ThursdayVibes",
           "platform": "X/Twitter"
         },
         {
-          "title": "Natura-1",
+          "title": "Quantum",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Natura-1",
+          "url": "https://twitter.com/search?q=Quantum",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "aaron rodgers mike mccarthy steelers",
+          "title": "cortez masto",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "john kennedy senator",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "child actor",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "personality",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "marcus fakatou",
+          "title": "rickie fowler",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "tomorrowland",
+          "title": "vans nettspend",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "scotland",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "rivals",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "ea sports fc",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "bowl projections 2026",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "country music",
+          "title": "thom tillis",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "working families tax cuts charitable deduction",
-          "traffic": "200",
+          "title": "senator tillis",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "supreme court ar 15",
-          "traffic": "200",
+          "title": "aaron rodgers tom brady feud",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "supreme",
+          "traffic": "20000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
