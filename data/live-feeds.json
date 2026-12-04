@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:05:14.622403+00:00",
+  "updatedAt": "2026-12-04T18:14:03.520657+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#ANTup",
+          "title": "#OlandriaxMonaleo",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23ANTup",
+          "url": "https://twitter.com/search?q=%23OlandriaxMonaleo",
           "platform": "X/Twitter"
         },
         {
-          "title": "#PValley",
+          "title": "#LastFourWatched",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23PValley",
+          "url": "https://twitter.com/search?q=%23LastFourWatched",
           "platform": "X/Twitter"
         },
         {
-          "title": "#nitrous",
+          "title": "#FridayVibes",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23nitrous",
+          "url": "https://twitter.com/search?q=%23FridayVibes",
           "platform": "X/Twitter"
         },
         {
-          "title": "McVay",
+          "title": "#BudHolidayDelivery",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=McVay",
+          "url": "https://twitter.com/search?q=%23BudHolidayDelivery",
           "platform": "X/Twitter"
         },
         {
-          "title": "Chris Jones",
+          "title": "#LetterboxdFriday",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Chris%20Jones",
+          "url": "https://twitter.com/search?q=%23LetterboxdFriday",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "rain",
+          "title": "kedon slovis",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "star",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "book",
+          "title": "kennedy center",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "milk",
-          "traffic": "100",
+          "title": "benjamin day",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "orange",
-          "traffic": "100",
+          "title": "la habana",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "river",
-          "traffic": "100",
+          "title": "andrew marsh",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "saudi pro league",
+          "title": "flash flood warning",
+          "traffic": "20000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "critics choice awards",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "weather san diego",
-          "traffic": "100",
+          "title": "tim cunningham actor",
+          "traffic": "5000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "game of thrones",
-          "traffic": "200",
+          "title": "chimere dike",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "yaroslav amosov",
-          "traffic": "200",
+          "title": "thomas mcgarrity",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
