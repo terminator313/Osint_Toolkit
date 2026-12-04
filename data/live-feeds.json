@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T16:44:50.039086+00:00",
+  "updatedAt": "2026-12-04T09:05:14.622403+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#HappyBirthdayJin",
+          "title": "#ANTup",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23HappyBirthdayJin",
+          "url": "https://twitter.com/search?q=%23ANTup",
           "platform": "X/Twitter"
         },
         {
-          "title": "#OurBelovedJinDay",
+          "title": "#PValley",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23OurBelovedJinDay",
+          "url": "https://twitter.com/search?q=%23PValley",
           "platform": "X/Twitter"
         },
         {
-          "title": "#WorldwideHandsomeJin",
+          "title": "#nitrous",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23WorldwideHandsomeJin",
+          "url": "https://twitter.com/search?q=%23nitrous",
           "platform": "X/Twitter"
         },
         {
-          "title": "#ThursdayVibes",
+          "title": "McVay",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23ThursdayVibes",
+          "url": "https://twitter.com/search?q=McVay",
           "platform": "X/Twitter"
         },
         {
-          "title": "Quantum",
+          "title": "Chris Jones",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Quantum",
+          "url": "https://twitter.com/search?q=Chris%20Jones",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "cortez masto",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "john kennedy senator",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "child actor",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "personality",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "rickie fowler",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "vans nettspend",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "thom tillis",
+          "title": "rain",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "senator tillis",
+          "title": "star",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "book",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "aaron rodgers tom brady feud",
-          "traffic": "500",
+          "title": "milk",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "supreme",
-          "traffic": "20000",
+          "title": "orange",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "river",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "saudi pro league",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "weather san diego",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "game of thrones",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "yaroslav amosov",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
