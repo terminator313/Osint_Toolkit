@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:14:03.520657+00:00",
+  "updatedAt": "2026-12-05T01:11:15.141612+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#OlandriaxMonaleo",
+          "title": "#ROHFinalBattle",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23OlandriaxMonaleo",
+          "url": "https://twitter.com/search?q=%23ROHFinalBattle",
           "platform": "X/Twitter"
         },
         {
-          "title": "#LastFourWatched",
+          "title": "#GamerBio",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23LastFourWatched",
+          "url": "https://twitter.com/search?q=%23GamerBio",
           "platform": "X/Twitter"
         },
         {
-          "title": "#FridayVibes",
+          "title": "#FursuitFriday",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23FridayVibes",
+          "url": "https://twitter.com/search?q=%23FursuitFriday",
           "platform": "X/Twitter"
         },
         {
-          "title": "#BudHolidayDelivery",
+          "title": "Reagan Library",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23BudHolidayDelivery",
+          "url": "https://twitter.com/search?q=Reagan%20Library",
           "platform": "X/Twitter"
         },
         {
-          "title": "#LetterboxdFriday",
+          "title": "Ohio State and Alabama",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23LetterboxdFriday",
+          "url": "https://twitter.com/search?q=Ohio%20State%20and%20Alabama",
           "platform": "X/Twitter"
         }
       ],
@@ -56,52 +56,52 @@
       "status": "ok",
       "items": [
         {
-          "title": "kedon slovis",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "kennedy center",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "benjamin day",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "la habana",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "andrew marsh",
+          "title": "husker volleyball",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "flash flood warning",
-          "traffic": "20000",
+          "title": "pride and prejudice netflix",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "critics choice awards",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "tim cunningham actor",
-          "traffic": "5000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "chimere dike",
+          "title": "dominick barlow",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "thomas mcgarrity",
+          "title": "kentavious caldwell-pope",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "braylon mullins",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "princeton high school football",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "munford high school football",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "kurtis rourke",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "joe pesci",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "ncaa",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
