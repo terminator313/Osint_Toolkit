@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:11:15.141612+00:00",
+  "updatedAt": "2026-12-05T09:31:14.828635+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#ROHFinalBattle",
+          "title": "#TheLastDriveIn",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23ROHFinalBattle",
+          "url": "https://twitter.com/search?q=%23TheLastDriveIn",
           "platform": "X/Twitter"
         },
         {
-          "title": "#GamerBio",
+          "title": "#MutantFam",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23GamerBio",
+          "url": "https://twitter.com/search?q=%23MutantFam",
           "platform": "X/Twitter"
         },
         {
-          "title": "#FursuitFriday",
+          "title": "#WilliamEstConcertD1",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23FursuitFriday",
+          "url": "https://twitter.com/search?q=%23WilliamEstConcertD1",
           "platform": "X/Twitter"
         },
         {
-          "title": "Reagan Library",
+          "title": "Kyrie",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Reagan%20Library",
+          "url": "https://twitter.com/search?q=Kyrie",
           "platform": "X/Twitter"
         },
         {
-          "title": "Ohio State and Alabama",
+          "title": "Asians",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Ohio%20State%20and%20Alabama",
+          "url": "https://twitter.com/search?q=Asians",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "husker volleyball",
+          "title": "denver weather snow forecast",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "pride and prejudice netflix",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "dominick barlow",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "kentavious caldwell-pope",
+          "title": "beach hazards statement",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "braylon mullins",
-          "traffic": "500",
+          "title": "jaden smith",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "princeton high school football",
-          "traffic": "500",
+          "title": "invincible",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "munford high school football",
+          "title": "miles teller",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "meghan markle",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "kurtis rourke",
-          "traffic": "200",
+          "title": "today wordle hints",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "joe pesci",
-          "traffic": "200",
+          "title": "matthew mayich",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "ncaa",
-          "traffic": "1000",
+          "title": "modestino rodrigues",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "elves brener",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
