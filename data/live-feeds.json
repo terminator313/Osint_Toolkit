@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:36:58.523648+00:00",
+  "updatedAt": "2026-12-06T00:45:23.635237+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#UFCSaudiaArabia",
+          "title": "#SECChampionship",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23UFCSaudiaArabia",
+          "url": "https://twitter.com/search?q=%23SECChampionship",
           "platform": "X/Twitter"
         },
         {
-          "title": "#ACCChampionship",
+          "title": "#TEXvsUGA",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23ACCChampionship",
+          "url": "https://twitter.com/search?q=%23TEXvsUGA",
           "platform": "X/Twitter"
         },
         {
-          "title": "#Caturday",
+          "title": "#HookEm",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23Caturday",
+          "url": "https://twitter.com/search?q=%23HookEm",
           "platform": "X/Twitter"
         },
         {
-          "title": "Poch",
+          "title": "#GoDawgs",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Poch",
+          "url": "https://twitter.com/search?q=%23GoDawgs",
           "platform": "X/Twitter"
         },
         {
-          "title": "Mallory",
+          "title": "Gunner Stockton",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Mallory",
+          "url": "https://twitter.com/search?q=Gunner%20Stockton",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "uk basketball",
-          "traffic": "2000",
+          "title": "macaulay culkin",
+          "traffic": "10000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "az vs psv",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "u of a basketball",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "allen vs lewisville",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "brooks nader",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "alabama a&m vs prairie view",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "blue jackets vs predators",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "christkindlmarket",
+          "title": "mandy moore",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "slippery rock football",
+          "title": "smu basketball",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "nebraska vs creighton",
+          "title": "jennifer garner",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "ncaa football today",
+          "traffic": "20000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "football playoffs",
+          "traffic": "5000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "ben affleck",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "flyers vs wild",
           "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "lee corso",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "talyn taylor uga",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
