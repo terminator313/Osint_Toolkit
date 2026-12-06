@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:45:23.635237+00:00",
+  "updatedAt": "2026-12-06T08:31:25.888609+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#SECChampionship",
+          "title": "#iufb",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SECChampionship",
+          "url": "https://twitter.com/search?q=%23iufb",
           "platform": "X/Twitter"
         },
         {
-          "title": "#TEXvsUGA",
+          "title": "#WilliamEstConcertD2",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23TEXvsUGA",
+          "url": "https://twitter.com/search?q=%23WilliamEstConcertD2",
           "platform": "X/Twitter"
         },
         {
-          "title": "#HookEm",
+          "title": "#SixYearsWithMCWonyoung",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23HookEm",
+          "url": "https://twitter.com/search?q=%23SixYearsWithMCWonyoung",
           "platform": "X/Twitter"
         },
         {
-          "title": "#GoDawgs",
+          "title": "Roscoe",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23GoDawgs",
+          "url": "https://twitter.com/search?q=Roscoe",
           "platform": "X/Twitter"
         },
         {
-          "title": "Gunner Stockton",
+          "title": "Cam Spencer",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Gunner%20Stockton",
+          "url": "https://twitter.com/search?q=Cam%20Spencer",
           "platform": "X/Twitter"
         }
       ],
@@ -56,52 +56,52 @@
       "status": "ok",
       "items": [
         {
-          "title": "macaulay culkin",
-          "traffic": "10000",
+          "title": "millennials",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "mandy moore",
-          "traffic": "500",
+          "title": "lions vs falcons",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "smu basketball",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "jennifer garner",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "ncaa football today",
-          "traffic": "20000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "football playoffs",
-          "traffic": "5000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "ben affleck",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "flyers vs wild",
+          "title": "lawsuit",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "lee corso",
-          "traffic": "1000",
+          "title": "jensen ackles",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "talyn taylor uga",
+          "title": "sebastian stan",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "jennifer aniston",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "sandra bullock",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "swimming",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "polar vortex 2026",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "siloam springs arkansas",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
