@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:31:25.888609+00:00",
+  "updatedAt": "2026-12-06T17:38:43.946269+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#iufb",
+          "title": "#AskFFT",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23iufb",
+          "url": "https://twitter.com/search?q=%23AskFFT",
           "platform": "X/Twitter"
         },
         {
-          "title": "#WilliamEstConcertD2",
+          "title": "#DreaminaMakeBrandsSeen",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23WilliamEstConcertD2",
+          "url": "https://twitter.com/search?q=%23DreaminaMakeBrandsSeen",
           "platform": "X/Twitter"
         },
         {
-          "title": "#SixYearsWithMCWonyoung",
+          "title": "#SundayVibes",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SixYearsWithMCWonyoung",
+          "url": "https://twitter.com/search?q=%23SundayVibes",
           "platform": "X/Twitter"
         },
         {
-          "title": "Roscoe",
+          "title": "#ProBowlVote",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Roscoe",
+          "url": "https://twitter.com/search?q=%23ProBowlVote",
           "platform": "X/Twitter"
         },
         {
-          "title": "Cam Spencer",
+          "title": "Asians",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Cam%20Spencer",
+          "url": "https://twitter.com/search?q=Asians",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "millennials",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "lions vs falcons",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "lawsuit",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "jensen ackles",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "sebastian stan",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "jennifer aniston",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "sandra bullock",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "swimming",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "polar vortex 2026",
+          "title": "georgia no 1 coaches poll",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "siloam springs arkansas",
+          "title": "vinícius júnior",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "florida state vs notre dame",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "la liga",
+          "traffic": "20000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "la liga standings",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "heather dinich",
+          "traffic": "20000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "kudus",
           "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "fantasypros",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "maryland vs ohio state",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "katie george",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
