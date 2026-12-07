@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:54:49.162214+00:00",
+  "updatedAt": "2026-12-07T06:13:56.836773+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#FlyEaglesFly",
+          "title": "#HereWeGo",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23FlyEaglesFly",
+          "url": "https://twitter.com/search?q=%23HereWeGo",
           "platform": "X/Twitter"
         },
         {
-          "title": "#SKOL",
+          "title": "#TheGildedAge",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SKOL",
+          "url": "https://twitter.com/search?q=%23TheGildedAge",
           "platform": "X/Twitter"
         },
         {
-          "title": "#BUFvsNE",
+          "title": "#RHOP",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23BUFvsNE",
+          "url": "https://twitter.com/search?q=%23RHOP",
           "platform": "X/Twitter"
         },
         {
-          "title": "#BroncosCountry",
+          "title": "Caruso",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23BroncosCountry",
+          "url": "https://twitter.com/search?q=Caruso",
           "platform": "X/Twitter"
         },
         {
-          "title": "Tommy Cutlets",
+          "title": "#HOUvsPIT",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Tommy%20Cutlets",
+          "url": "https://twitter.com/search?q=%23HOUvsPIT",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "chris bell",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "weather in pittsburgh",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "medellín - atlético nacional",
-          "traffic": "5000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "apricot kernel poisoning",
+          "title": "nvidia stocks",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "harrison wallace",
+          "title": "dusty may",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "ar-pine bluff vs texas a&m",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "lakers vs thunder",
-          "traffic": "20000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "oilers vs blackhawks",
+          "title": "taylor swift toy story 5 black dress",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "kurt warner",
+          "title": "ion",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "quentin tarantino once upon hollywood sequel",
+          "title": "uv",
           "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "cai",
+          "traffic": "5000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "shane winnings",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "scarlett johansson ray gunn netflix",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "iger",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "galileo broadway review",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
