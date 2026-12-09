@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T19:17:34.542233+00:00",
+  "updatedAt": "2026-12-09T04:13:21.254732+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#TwitchRecap2026",
+          "title": "#RHONY",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23TwitchRecap2026",
+          "url": "https://twitter.com/search?q=%23RHONY",
           "platform": "X/Twitter"
         },
         {
-          "title": "#Seedance",
+          "title": "#WWENXT",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23Seedance",
+          "url": "https://twitter.com/search?q=%23WWENXT",
           "platform": "X/Twitter"
         },
         {
-          "title": "#SonicMovie4",
+          "title": "#rockandrollhalloffame",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SonicMovie4",
+          "url": "https://twitter.com/search?q=%23rockandrollhalloffame",
           "platform": "X/Twitter"
         },
         {
-          "title": "Cramer",
+          "title": "Bryson Howard",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Cramer",
+          "url": "https://twitter.com/search?q=Bryson%20Howard",
           "platform": "X/Twitter"
         },
         {
-          "title": "Antonio Brown",
+          "title": "Paul George",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Antonio%20Brown",
+          "url": "https://twitter.com/search?q=Paul%20George",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "qpr vs wolves",
+          "title": "joaquim boumtje boumtje",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "wrexham vs charlton",
+          "title": "mega millions drawing",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "champions",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "amy coney barrett",
-          "traffic": "5000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "al-ahli vs shabab alahli",
+          "title": "andrew garfield",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "champions league schedule",
-          "traffic": "5000",
+          "title": "stephon castle",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "villarreal",
+          "title": "scottie pippen",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "joel hofer",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "nfr round 6 results",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "john malkovich",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "cam spencer",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "real madrid vs madrid cff",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "morrisville",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "us government plane russia flight",
-          "traffic": "1000",
+          "title": "keldon johnson",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
