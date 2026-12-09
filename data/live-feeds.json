@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T04:13:21.254732+00:00",
+  "updatedAt": "2026-12-09T18:13:10.234969+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#RHONY",
+          "title": "#DabbleWrapped",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23RHONY",
+          "url": "https://twitter.com/search?q=%23DabbleWrapped",
           "platform": "X/Twitter"
         },
         {
-          "title": "#WWENXT",
+          "title": "#รักแห่งสยามTheMusicalGALA",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23WWENXT",
+          "url": "https://twitter.com/search?q=%23%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%A1TheMusicalGALA",
           "platform": "X/Twitter"
         },
         {
-          "title": "#rockandrollhalloffame",
+          "title": "#justinsocidev",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23rockandrollhalloffame",
+          "url": "https://twitter.com/search?q=%23justinsocidev",
           "platform": "X/Twitter"
         },
         {
-          "title": "Bryson Howard",
+          "title": "Section 219",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Bryson%20Howard",
+          "url": "https://twitter.com/search?q=Section%20219",
           "platform": "X/Twitter"
         },
         {
-          "title": "Paul George",
+          "title": "#WednesdayMotivation",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Paul%20George",
+          "url": "https://twitter.com/search?q=%23WednesdayMotivation",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "joaquim boumtje boumtje",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "mega millions drawing",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "andrew garfield",
+          "title": "byu football tickets",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "stephon castle",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "scottie pippen",
+          "title": "twin peaks game",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "joel hofer",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "nfr round 6 results",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "john malkovich",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "cam spencer",
+          "title": "bill gates",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "keldon johnson",
+          "title": "criminal investigation",
           "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "marco rubio",
+          "traffic": "5000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "eastern ct state university",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "sundance",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "slovan bratislava vs shakhtar donetsk",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "taskmaster world tour",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "wsl",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
