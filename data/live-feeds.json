@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T07:47:50.462736+00:00",
+  "updatedAt": "2026-12-11T01:04:26.815991+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#Survivor51",
+          "title": "#TheGameAwards",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23Survivor51",
+          "url": "https://twitter.com/search?q=%23TheGameAwards",
           "platform": "X/Twitter"
         },
         {
-          "title": "#AEWDynamite",
+          "title": "#GoBlue",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23AEWDynamite",
+          "url": "https://twitter.com/search?q=%23GoBlue",
           "platform": "X/Twitter"
         },
         {
-          "title": "#GoKingsGo",
+          "title": "#Lovescape",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23GoKingsGo",
+          "url": "https://twitter.com/search?q=%23Lovescape",
           "platform": "X/Twitter"
         },
         {
-          "title": "Sherwood",
+          "title": "James Wade",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Sherwood",
+          "url": "https://twitter.com/search?q=James%20Wade",
           "platform": "X/Twitter"
         },
         {
-          "title": "Valu",
+          "title": "Starry Night",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Valu",
+          "url": "https://twitter.com/search?q=Starry%20Night",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "al pacino",
-          "traffic": "200",
+          "title": "wheel of fortune",
+          "traffic": "10000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "golf",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "amc stock",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "rklb stock",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "latest news",
+          "title": "sophie cunningham maxim photos",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "pluto",
+          "title": "game awards host",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "marvel",
+          "title": "monster hunter wilds ascendance beta",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "michael douglas",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "wow forever",
+          "title": "justin timberlake documentary",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "miles teller",
+          "title": "kevin o'connell",
           "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "yatoro",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "twitch",
+          "traffic": "5000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "marcus jones",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "cold weather advisory",
+          "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
