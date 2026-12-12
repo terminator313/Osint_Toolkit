@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:52:35.399072+00:00",
+  "updatedAt": "2026-12-12T08:34:25.922307+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#FursuitFriday",
+          "title": "#FuryJoshua",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23FursuitFriday",
+          "url": "https://twitter.com/search?q=%23FuryJoshua",
           "platform": "X/Twitter"
         },
         {
-          "title": "#LastFourWatched",
+          "title": "#OPLive",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23LastFourWatched",
+          "url": "https://twitter.com/search?q=%23OPLive",
           "platform": "X/Twitter"
         },
         {
-          "title": "#FridayVibes",
+          "title": "#TurnItAllTeal",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23FridayVibes",
+          "url": "https://twitter.com/search?q=%23TurnItAllTeal",
           "platform": "X/Twitter"
         },
         {
-          "title": "#LetterboxdFriday",
+          "title": "Kaiden Fitterer",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23LetterboxdFriday",
+          "url": "https://twitter.com/search?q=Kaiden%20Fitterer",
           "platform": "X/Twitter"
         },
         {
-          "title": "Happy Friyay",
+          "title": "#BaddiesOriginals",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Happy%20Friyay",
+          "url": "https://twitter.com/search?q=%23BaddiesOriginals",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "mark kelly",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "james lankford",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "brian kelly",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "keira knightley",
+          "title": "robert de niro",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "smuggling",
-          "traffic": "500",
+          "title": "rui hachimura",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "ticket master",
-          "traffic": "500",
+          "title": "tsm stock",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "winter storm forecast",
-          "traffic": "1000",
+          "title": "unrivaled basketball",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "kyiv",
-          "traffic": "200",
+          "title": "p.j. washington",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "teri hatcher",
-          "traffic": "500",
+          "title": "arm stock",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "passport leak",
-          "traffic": "1000",
+          "title": "jeff bezos",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "jaguars vs ravens",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "louisiana lottery",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "bloomberg",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
