@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:51:38.369781+00:00",
+  "updatedAt": "2026-12-13T14:07:41.502613+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#UFC335",
+          "title": "#FoolInLoveFinalEP",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23UFC335",
+          "url": "https://twitter.com/search?q=%23FoolInLoveFinalEP",
           "platform": "X/Twitter"
         },
         {
-          "title": "#NXTTLC",
+          "title": "#SundayVibes",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23NXTTLC",
+          "url": "https://twitter.com/search?q=%23SundayVibes",
           "platform": "X/Twitter"
         },
         {
-          "title": "#HeismanTrophy",
+          "title": "#INDvsSL",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23HeismanTrophy",
+          "url": "https://twitter.com/search?q=%23INDvsSL",
           "platform": "X/Twitter"
         },
         {
-          "title": "Shelstad",
+          "title": "Third Sunday of Advent",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Shelstad",
+          "url": "https://twitter.com/search?q=Third%20Sunday%20of%20Advent",
           "platform": "X/Twitter"
         },
         {
-          "title": "Jack Harrison",
+          "title": "Alex Jones",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Jack%20Harrison",
+          "url": "https://twitter.com/search?q=Alex%20Jones",
           "platform": "X/Twitter"
         }
       ],
@@ -56,52 +56,52 @@
       "status": "ok",
       "items": [
         {
-          "title": "ufc",
-          "traffic": "100000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "darian mensah",
-          "traffic": "5000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "gio lopez",
-          "traffic": "20000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "rob ezell",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "will ferrell",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "chris fowler",
+          "title": "farrah fawcett",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "knicks vs heat",
-          "traffic": "2000",
+          "title": "nfl week 14",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "washington wizards",
-          "traffic": "1000",
+          "title": "kimbal musk",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "who votes on the heisman trophy",
+          "title": "browns depth chart",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "prison",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "blues vs stars",
+          "title": "gurnoor brar",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "chantal danielle death reason",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "geminids",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "browns vs falcons",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "arnold schwarzenegger",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
