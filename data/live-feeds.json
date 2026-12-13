@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:34:25.922307+00:00",
+  "updatedAt": "2026-12-13T00:51:38.369781+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#FuryJoshua",
+          "title": "#UFC335",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23FuryJoshua",
+          "url": "https://twitter.com/search?q=%23UFC335",
           "platform": "X/Twitter"
         },
         {
-          "title": "#OPLive",
+          "title": "#NXTTLC",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23OPLive",
+          "url": "https://twitter.com/search?q=%23NXTTLC",
           "platform": "X/Twitter"
         },
         {
-          "title": "#TurnItAllTeal",
+          "title": "#HeismanTrophy",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23TurnItAllTeal",
+          "url": "https://twitter.com/search?q=%23HeismanTrophy",
           "platform": "X/Twitter"
         },
         {
-          "title": "Kaiden Fitterer",
+          "title": "Shelstad",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Kaiden%20Fitterer",
+          "url": "https://twitter.com/search?q=Shelstad",
           "platform": "X/Twitter"
         },
         {
-          "title": "#BaddiesOriginals",
+          "title": "Jack Harrison",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23BaddiesOriginals",
+          "url": "https://twitter.com/search?q=Jack%20Harrison",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "robert de niro",
+          "title": "ufc",
+          "traffic": "100000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "darian mensah",
+          "traffic": "5000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "gio lopez",
+          "traffic": "20000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "rob ezell",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "will ferrell",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "chris fowler",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "rui hachimura",
-          "traffic": "100",
+          "title": "knicks vs heat",
+          "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "tsm stock",
-          "traffic": "100",
+          "title": "washington wizards",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "unrivaled basketball",
-          "traffic": "100",
+          "title": "who votes on the heisman trophy",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "p.j. washington",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "arm stock",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "jeff bezos",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "jaguars vs ravens",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "louisiana lottery",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "bloomberg",
-          "traffic": "100",
+          "title": "blues vs stars",
+          "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
