@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T05:12:16.685912+00:00",
+  "updatedAt": "2026-12-14T23:07:15.808140+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#GoPackGo",
+          "title": "#socialplatforms_org",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23GoPackGo",
+          "url": "https://twitter.com/search?q=%23socialplatforms_org",
           "platform": "X/Twitter"
         },
         {
-          "title": "#BUFvsGB",
+          "title": "#HULTOT",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23BUFvsGB",
+          "url": "https://twitter.com/search?q=%23HULTOT",
           "platform": "X/Twitter"
         },
         {
-          "title": "#TheGildedAge",
+          "title": "#COYS",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23TheGildedAge",
+          "url": "https://twitter.com/search?q=%23COYS",
           "platform": "X/Twitter"
         },
         {
-          "title": "Chivas",
+          "title": "Secret Wars",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Chivas",
+          "url": "https://twitter.com/search?q=Secret%20Wars",
           "platform": "X/Twitter"
         },
         {
-          "title": "Beane",
+          "title": "Virginia Foxx",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Beane",
+          "url": "https://twitter.com/search?q=Virginia%20Foxx",
           "platform": "X/Twitter"
         }
       ],
@@ -56,52 +56,52 @@
       "status": "ok",
       "items": [
         {
-          "title": "deportes",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "are the packers out of the playoffs",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "coleman owen",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "nfc wild card standings",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "darius acuff",
+          "title": "nicolás maduro",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "is instagram down",
-          "traffic": "100000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "josé paradela",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "walton goggins",
+          "title": "cate blanchett",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "chivas vs cruz azul prediction",
+          "title": "housing recession",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "robert eggers",
+          "title": "ree drummond",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "josh cameron",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "jacoby windmon",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "el nino winter snow states",
+          "traffic": "10000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "blake baker",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "cboe volatility index",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "sauce gardner",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
