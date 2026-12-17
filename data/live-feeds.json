@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:38:30.357190+00:00",
+  "updatedAt": "2026-12-17T00:43:27.894497+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
+          "title": "#STAKExDRAKE",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=%23STAKExDRAKE",
+          "platform": "X/Twitter"
+        },
+        {
+          "title": "#floridatwt",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=%23floridatwt",
+          "platform": "X/Twitter"
+        },
+        {
           "title": "#SantaChat",
           "metric": "Trend",
           "url": "https://twitter.com/search?q=%23SantaChat",
           "platform": "X/Twitter"
         },
         {
-          "title": "#CrackTheEgg",
+          "title": "#2026VGenTimelapse",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23CrackTheEgg",
+          "url": "https://twitter.com/search?q=%232026VGenTimelapse",
           "platform": "X/Twitter"
         },
         {
-          "title": "#CashInWithRitas",
+          "title": "Devin Carter",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23CashInWithRitas",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "Winna",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=Winna",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "Gemini Titanium",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=Gemini%20Titanium",
+          "url": "https://twitter.com/search?q=Devin%20Carter",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "al-fayha vs al-nassr standings",
-          "traffic": "2000",
+          "title": "ryan seacrest",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "riley green on ella langley",
+          "title": "fbi",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "cowboy state daily",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "amen thompson",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "duke vs ucla",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "anthony black",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "novena de aguinaldos colombia",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "reus fcr - real sociedad",
-          "traffic": "50000",
+          "title": "knicks vs pelicans",
+          "traffic": "10000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "al nassr",
+          "title": "kings vs thunder",
           "traffic": "5000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "aek athens",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "dulles airport flights turbulence emergency",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "gvvv - feyenoord",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "girona - alavés",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "lyondellbasell",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "houston fire",
-          "traffic": "500",
+          "title": "heat vs grizzlies",
+          "traffic": "5000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
