@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:57:58.492154+00:00",
+  "updatedAt": "2026-12-17T18:53:06.696757+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#ThursdayVibes",
+          "title": "#BuschColdAndSmoothSweepstakes",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23ThursdayVibes",
+          "url": "https://twitter.com/search?q=%23BuschColdAndSmoothSweepstakes",
           "platform": "X/Twitter"
         },
         {
-          "title": "#ThursdayMotivation",
+          "title": "#DanSeats",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23ThursdayMotivation",
+          "url": "https://twitter.com/search?q=%23DanSeats",
           "platform": "X/Twitter"
         },
         {
-          "title": "#PutThatInYourPipe",
+          "title": "#ICLR2027",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23PutThatInYourPipe",
+          "url": "https://twitter.com/search?q=%23ICLR2027",
           "platform": "X/Twitter"
         },
         {
-          "title": "$MRNA",
+          "title": "Bill Clinton",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%24MRNA",
+          "url": "https://twitter.com/search?q=Bill%20Clinton",
           "platform": "X/Twitter"
         },
         {
-          "title": "Valeria",
+          "title": "Epstien",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Valeria",
+          "url": "https://twitter.com/search?q=Epstien",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "anthony mackie",
+          "title": "tommy tuberville",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "disney+",
+          "title": "oliver stark",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "world chess",
+          "title": "tuberville",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "michael durrell",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "savannah chrisley comments chase baby",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "monica barbaro",
+          "title": "al hilal sfc vs abha club standings",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "cj gardner johnson",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "west indies vs pakistan",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "new braunfels high school",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "wsl",
           "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "jenny lim",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "disney plus",
-          "traffic": "10000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "acn stock",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "christmas music",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "fortnite winterfest 2026",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "house speaker mike johnson",
-          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
