@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:52:11.802118+00:00",
+  "updatedAt": "2026-12-17T13:57:58.492154+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#Survivor51",
+          "title": "#ThursdayVibes",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23Survivor51",
+          "url": "https://twitter.com/search?q=%23ThursdayVibes",
           "platform": "X/Twitter"
         },
         {
-          "title": "#LakeShow",
+          "title": "#ThursdayMotivation",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23LakeShow",
+          "url": "https://twitter.com/search?q=%23ThursdayMotivation",
           "platform": "X/Twitter"
         },
         {
-          "title": "#AEWDynamite",
+          "title": "#PutThatInYourPipe",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23AEWDynamite",
+          "url": "https://twitter.com/search?q=%23PutThatInYourPipe",
           "platform": "X/Twitter"
         },
         {
-          "title": "#AEWCollision",
+          "title": "$MRNA",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23AEWCollision",
+          "url": "https://twitter.com/search?q=%24MRNA",
           "platform": "X/Twitter"
         },
         {
-          "title": "Dunn",
+          "title": "Valeria",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Dunn",
+          "url": "https://twitter.com/search?q=Valeria",
           "platform": "X/Twitter"
         }
       ],
@@ -56,52 +56,52 @@
       "status": "ok",
       "items": [
         {
-          "title": "uhaul",
-          "traffic": "200",
+          "title": "anthony mackie",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "spacex launch",
+          "title": "disney+",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "xqc",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "covid test",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "sara duterte impeachment update",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "insurance",
+          "title": "world chess",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "jonah hill",
+          "title": "monica barbaro",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "jenny lim",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "portos",
+          "title": "disney plus",
+          "traffic": "10000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "acn stock",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "mitch marner",
+          "title": "christmas music",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "fortnite winterfest 2026",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "sentry",
+          "title": "house speaker mike johnson",
           "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
