@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:43:27.894497+00:00",
+  "updatedAt": "2026-12-17T06:52:11.802118+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#STAKExDRAKE",
+          "title": "#Survivor51",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23STAKExDRAKE",
+          "url": "https://twitter.com/search?q=%23Survivor51",
           "platform": "X/Twitter"
         },
         {
-          "title": "#floridatwt",
+          "title": "#LakeShow",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23floridatwt",
+          "url": "https://twitter.com/search?q=%23LakeShow",
           "platform": "X/Twitter"
         },
         {
-          "title": "#SantaChat",
+          "title": "#AEWDynamite",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SantaChat",
+          "url": "https://twitter.com/search?q=%23AEWDynamite",
           "platform": "X/Twitter"
         },
         {
-          "title": "#2026VGenTimelapse",
+          "title": "#AEWCollision",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%232026VGenTimelapse",
+          "url": "https://twitter.com/search?q=%23AEWCollision",
           "platform": "X/Twitter"
         },
         {
-          "title": "Devin Carter",
+          "title": "Dunn",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Devin%20Carter",
+          "url": "https://twitter.com/search?q=Dunn",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "ryan seacrest",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "fbi",
+          "title": "uhaul",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "cowboy state daily",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "amen thompson",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "duke vs ucla",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "anthony black",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "novena de aguinaldos colombia",
+          "title": "spacex launch",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "knicks vs pelicans",
-          "traffic": "10000",
+          "title": "xqc",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "kings vs thunder",
-          "traffic": "5000",
+          "title": "covid test",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "heat vs grizzlies",
-          "traffic": "5000",
+          "title": "sara duterte impeachment update",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "insurance",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "jonah hill",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "portos",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "mitch marner",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "sentry",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
