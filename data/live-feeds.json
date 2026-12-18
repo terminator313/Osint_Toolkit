@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:46:46.689571+00:00",
+  "updatedAt": "2026-12-18T14:40:09.416748+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
+          "title": "#FridayVibes",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=%23FridayVibes",
+          "platform": "X/Twitter"
+        },
+        {
+          "title": "#adsareahere",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=%23adsareahere",
+          "platform": "X/Twitter"
+        },
+        {
           "title": "#AvengersDoomsday",
           "metric": "Trend",
           "url": "https://twitter.com/search?q=%23AvengersDoomsday",
           "platform": "X/Twitter"
         },
         {
-          "title": "#FTTB",
+          "title": "Finally Friday",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23FTTB",
+          "url": "https://twitter.com/search?q=Finally%20Friday",
           "platform": "X/Twitter"
         },
         {
-          "title": "#TNFonPrime",
+          "title": "#FridayMotivation",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23TNFonPrime",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "Olivia Babcock",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=Olivia%20Babcock",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "#SFvsLAC",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SFvsLAC",
+          "url": "https://twitter.com/search?q=%23FridayMotivation",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "florence pugh",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "sicario",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "guardians of the galaxy",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "chris hemsworth",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "trump approval rating",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "rivals",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "peter thiel",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "michael b jordan",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "荣梓杉",
+          "title": "uconn football",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "skydive chatgpt price",
+          "title": "earthquake today",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "apple settlement claim",
           "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "today show",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "japan earthquake",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "the handmaid's tale",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "cbc kids",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "world chess",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "netflix",
+          "traffic": "5000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "ncaa volleyball championships",
+          "traffic": "50000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
