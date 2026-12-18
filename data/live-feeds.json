@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:28:28.739802+00:00",
+  "updatedAt": "2026-12-18T22:59:36.262541+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#FursuitFriday",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23FursuitFriday",
-          "platform": "X/Twitter"
-        },
-        {
           "title": "#RaisingTheCannons",
           "metric": "Trend",
           "url": "https://twitter.com/search?q=%23RaisingTheCannons",
           "platform": "X/Twitter"
         },
         {
-          "title": "#BudHolidayDelivery",
+          "title": "#RollTide",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23BudHolidayDelivery",
+          "url": "https://twitter.com/search?q=%23RollTide",
           "platform": "X/Twitter"
         },
         {
-          "title": "Good Friday",
+          "title": "#Blackhawks",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Good%20Friday",
+          "url": "https://twitter.com/search?q=%23Blackhawks",
           "platform": "X/Twitter"
         },
         {
-          "title": "Tyrone",
+          "title": "Muse Glimmer 1.5",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Tyrone",
+          "url": "https://twitter.com/search?q=Muse%20Glimmer%201.5",
+          "platform": "X/Twitter"
+        },
+        {
+          "title": "Gemini Helium",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=Gemini%20Helium",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "lecce vs inter",
+          "title": "lawsuit",
+          "traffic": "5000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "cfp playoff schedule",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "lecce - inter",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "astartes 2",
+          "title": "maría elvira salazar",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "bayern vs werder",
-          "traffic": "10000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "blackhawks",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "trey hendrickson",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "bear alexander",
+          "title": "vanderbilt basketball",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "cincinnati vs alabama",
-          "traffic": "50000",
+          "title": "missouri vs indiana",
+          "traffic": "5000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "madison brooks",
-          "traffic": "500",
+          "title": "a'ja wilson caitlin clark wnba",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "wsl",
-          "traffic": "500",
+          "title": "cboe volatility index",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "chi mcbride hawaii five-0 actor",
+          "traffic": "5000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "derek carr",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "natalee holloway",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
