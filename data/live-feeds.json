@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:56:03.673804+00:00",
+  "updatedAt": "2026-12-18T07:46:46.689571+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -26,9 +26,9 @@
           "platform": "X/Twitter"
         },
         {
-          "title": "#SFvsLAC",
+          "title": "#FTTB",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SFvsLAC",
+          "url": "https://twitter.com/search?q=%23FTTB",
           "platform": "X/Twitter"
         },
         {
@@ -38,15 +38,15 @@
           "platform": "X/Twitter"
         },
         {
-          "title": "Tuberville",
+          "title": "Olivia Babcock",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Tuberville",
+          "url": "https://twitter.com/search?q=Olivia%20Babcock",
           "platform": "X/Twitter"
         },
         {
-          "title": "Thursday Night Football",
+          "title": "#SFvsLAC",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Thursday%20Night%20Football",
+          "url": "https://twitter.com/search?q=%23SFvsLAC",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "servicio de control de inmigración y aduanas",
-          "traffic": "2000",
+          "title": "florence pugh",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "keenan allen",
+          "title": "sicario",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "guardians of the galaxy",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "chris hemsworth",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "trump approval rating",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "rivals",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "peter thiel",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "michael b jordan",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "荣梓杉",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "khalil mack",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "san francisco",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "john harbaugh",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "hilary duff",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "wisconsin volleyball",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "mccaffrey",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "hillary duff",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "keandre lambert-smith",
-          "traffic": "500",
+          "title": "skydive chatgpt price",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
