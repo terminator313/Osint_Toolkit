@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:39:23.769321+00:00",
+  "updatedAt": "2026-12-18T01:56:03.673804+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -26,27 +26,27 @@
           "platform": "X/Twitter"
         },
         {
-          "title": "#pedoprotector",
+          "title": "#SFvsLAC",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23pedoprotector",
+          "url": "https://twitter.com/search?q=%23SFvsLAC",
           "platform": "X/Twitter"
         },
         {
-          "title": "#SSHolidays26",
+          "title": "#TNFonPrime",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SSHolidays26",
+          "url": "https://twitter.com/search?q=%23TNFonPrime",
           "platform": "X/Twitter"
         },
         {
-          "title": "Epstein",
+          "title": "Tuberville",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Epstein",
+          "url": "https://twitter.com/search?q=Tuberville",
           "platform": "X/Twitter"
         },
         {
-          "title": "Congress",
+          "title": "Thursday Night Football",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Congress",
+          "url": "https://twitter.com/search?q=Thursday%20Night%20Football",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "brock purdy stats",
-          "traffic": "500",
+          "title": "servicio de control de inmigración y aduanas",
+          "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "chargers schedule",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "arkansas supreme court",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "st. louis cardinals",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "when does secret wars come out",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "carabao cup draw",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "is jaylen brown playing tonight",
+          "title": "keenan allen",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "kasie hunt",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "sndk stock",
+          "title": "khalil mack",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "oscar naasei",
+          "title": "san francisco",
           "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "john harbaugh",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "hilary duff",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "wisconsin volleyball",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "mccaffrey",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "hillary duff",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "keandre lambert-smith",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
