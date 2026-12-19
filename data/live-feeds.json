@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:39:53.551924+00:00",
+  "updatedAt": "2026-12-19T13:50:39.430678+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#GoCougs",
+          "title": "#SaturdayVibes",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23GoCougs",
+          "url": "https://twitter.com/search?q=%23SaturdayVibes",
           "platform": "X/Twitter"
         },
         {
-          "title": "#iufb",
+          "title": "#GoVols",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23iufb",
+          "url": "https://twitter.com/search?q=%23GoVols",
           "platform": "X/Twitter"
         },
         {
-          "title": "#iskadiyebiri",
+          "title": "#Hawkeyes",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23iskadiyebiri",
+          "url": "https://twitter.com/search?q=%23Hawkeyes",
           "platform": "X/Twitter"
         },
         {
-          "title": "Hoosiers",
+          "title": "Gaetz",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Hoosiers",
+          "url": "https://twitter.com/search?q=Gaetz",
           "platform": "X/Twitter"
         },
         {
-          "title": "Mormons",
+          "title": "Dalai Lama",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Mormons",
+          "url": "https://twitter.com/search?q=Dalai%20Lama",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "jessica alba",
+          "title": "sassuolo vs parma",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "indiana fever fire stephanie white",
+          "title": "connections today",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "rdj",
+          "title": "belinda",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "solstice 2026",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "westminster academy choir",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "bryce harper",
+          "title": "millwall vs charlton",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "dewalt saw blade recall",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "alex fitzpatrick liv golf offer",
           "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "peter thiel",
+          "title": "adebayo",
           "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "kit connor",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "stark solutions doomsday",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "next marvel movie after doomsday",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "jump festa 2027",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "beyonder",
-          "traffic": "100",
+          "title": "caoimhin kelleher",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
