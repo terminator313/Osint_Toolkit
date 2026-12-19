@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:50:39.430678+00:00",
+  "updatedAt": "2026-12-19T18:05:29.663342+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
+          "title": "#Caturday",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=%23Caturday",
+          "platform": "X/Twitter"
+        },
+        {
           "title": "#SaturdayVibes",
           "metric": "Trend",
           "url": "https://twitter.com/search?q=%23SaturdayVibes",
           "platform": "X/Twitter"
         },
         {
-          "title": "#GoVols",
+          "title": "#TheGrimLoverEP4",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23GoVols",
+          "url": "https://twitter.com/search?q=%23TheGrimLoverEP4",
           "platform": "X/Twitter"
         },
         {
-          "title": "#Hawkeyes",
+          "title": "Xavier Gilliam",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23Hawkeyes",
+          "url": "https://twitter.com/search?q=Xavier%20Gilliam",
           "platform": "X/Twitter"
         },
         {
-          "title": "Gaetz",
+          "title": "Fulham",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Gaetz",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "Dalai Lama",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=Dalai%20Lama",
+          "url": "https://twitter.com/search?q=Fulham",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "sassuolo vs parma",
+          "title": "virgil van dijk",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "connections today",
+          "title": "flames vs panthers",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "taylor sheridan new streaming show",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "wsl",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "naia football championship",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "very high covid wastewater states",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "faizon brandon",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "cortland football",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "norwich city vs wolverhampton wanderers f.c. standings",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "belinda",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "solstice 2026",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "westminster academy choir",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "millwall vs charlton",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "dewalt saw blade recall",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "alex fitzpatrick liv golf offer",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "adebayo",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "caoimhin kelleher",
-          "traffic": "200",
+          "title": "posiciones de manchester city contra hull city",
+          "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
