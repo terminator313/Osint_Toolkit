@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:05:29.663342+00:00",
+  "updatedAt": "2026-12-19T21:34:11.359896+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#Caturday",
+          "title": "#GoVols",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23Caturday",
+          "url": "https://twitter.com/search?q=%23GoVols",
           "platform": "X/Twitter"
         },
         {
-          "title": "#SaturdayVibes",
+          "title": "#CFBPlayoff",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SaturdayVibes",
+          "url": "https://twitter.com/search?q=%23CFBPlayoff",
           "platform": "X/Twitter"
         },
         {
-          "title": "#TheGrimLoverEP4",
+          "title": "#HookEm",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23TheGrimLoverEP4",
+          "url": "https://twitter.com/search?q=%23HookEm",
           "platform": "X/Twitter"
         },
         {
-          "title": "Xavier Gilliam",
+          "title": "A&#39;ja",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Xavier%20Gilliam",
+          "url": "https://twitter.com/search?q=A&#39;ja",
           "platform": "X/Twitter"
         },
         {
-          "title": "Fulham",
+          "title": "Maximo Adams",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Fulham",
+          "url": "https://twitter.com/search?q=Maximo%20Adams",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "virgil van dijk",
+          "title": "colin simmons",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "flames vs panthers",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "taylor sheridan new streaming show",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "wsl",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "naia football championship",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "very high covid wastewater states",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "faizon brandon",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "cortland football",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "norwich city vs wolverhampton wanderers f.c. standings",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "posiciones de manchester city contra hull city",
+          "title": "rosie o'donnell",
           "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "jack nicklaus",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "cam coleman",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "stephenville football",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "bryan battle",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "rasean jones",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "wisconsin vs auburn",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "harding football",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "will muschamp",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
