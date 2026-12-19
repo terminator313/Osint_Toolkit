@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:58:21.025246+00:00",
+  "updatedAt": "2026-12-19T07:39:53.551924+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,15 +20,9 @@
       "status": "ok",
       "items": [
         {
-          "title": "#iubb",
+          "title": "#GoCougs",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23iubb",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "#RaisingTheCannons",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23RaisingTheCannons",
+          "url": "https://twitter.com/search?q=%23GoCougs",
           "platform": "X/Twitter"
         },
         {
@@ -38,15 +32,21 @@
           "platform": "X/Twitter"
         },
         {
-          "title": "Nick Cannon",
+          "title": "#iskadiyebiri",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Nick%20Cannon",
+          "url": "https://twitter.com/search?q=%23iskadiyebiri",
           "platform": "X/Twitter"
         },
         {
-          "title": "TPUSA",
+          "title": "Hoosiers",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=TPUSA",
+          "url": "https://twitter.com/search?q=Hoosiers",
+          "platform": "X/Twitter"
+        },
+        {
+          "title": "Mormons",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=Mormons",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "flyers",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "jennifer garner",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "detención",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "nfl mock draft",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "bill murray",
+          "title": "jessica alba",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "justice department comey indictment failure",
+          "title": "indiana fever fire stephanie white",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "rdj",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "bryce harper",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "peter thiel",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "kit connor",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "stark solutions doomsday",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "brandon miller",
+          "title": "next marvel movie after doomsday",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "youtube tv",
-          "traffic": "5000",
+          "title": "jump festa 2027",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "lsu basketball",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "faletau satuala",
-          "traffic": "500",
+          "title": "beyonder",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
