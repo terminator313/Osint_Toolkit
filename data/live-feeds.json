@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:28:32.130249+00:00",
+  "updatedAt": "2026-12-20T05:31:08.646825+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#FlyEaglesFly",
+          "title": "#AEWWorldsEnd",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23FlyEaglesFly",
+          "url": "https://twitter.com/search?q=%23AEWWorldsEnd",
           "platform": "X/Twitter"
         },
         {
-          "title": "#HookEm",
+          "title": "#CHIvsBUF",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23HookEm",
+          "url": "https://twitter.com/search?q=%23CHIvsBUF",
           "platform": "X/Twitter"
         },
         {
-          "title": "#SEAvsPHI",
+          "title": "#HaneyParo",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SEAvsPHI",
+          "url": "https://twitter.com/search?q=%23HaneyParo",
           "platform": "X/Twitter"
         },
         {
-          "title": "Saquon",
+          "title": "Kincaid",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Saquon",
+          "url": "https://twitter.com/search?q=Kincaid",
           "platform": "X/Twitter"
         },
         {
-          "title": "Malachi Moreno",
+          "title": "#TTUvsMIA",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Malachi%20Moreno",
+          "url": "https://twitter.com/search?q=%23TTUvsMIA",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "bulls vs mavericks",
-          "traffic": "10000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "charbonnet",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "nc state vs ole miss",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "sfa vs montana state",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "jsn",
+          "title": "howard lutnick",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "rashid shaheed",
+          "title": "san jose sharks",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "tom izzo",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "meghan, duchess of sussex",
+          "title": "dinghy",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "aj epenesa",
+          "title": "내일 날씨",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "jonathan jones",
+          "title": "deadpool",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "miami coach",
           "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "miami head coach",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "dampier",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "colman domingo",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "ashley padilla",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
