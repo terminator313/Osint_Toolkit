@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:34:11.359896+00:00",
+  "updatedAt": "2026-12-20T00:28:32.130249+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,15 +20,9 @@
       "status": "ok",
       "items": [
         {
-          "title": "#GoVols",
+          "title": "#FlyEaglesFly",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23GoVols",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "#CFBPlayoff",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23CFBPlayoff",
+          "url": "https://twitter.com/search?q=%23FlyEaglesFly",
           "platform": "X/Twitter"
         },
         {
@@ -38,15 +32,21 @@
           "platform": "X/Twitter"
         },
         {
-          "title": "A&#39;ja",
+          "title": "#SEAvsPHI",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=A&#39;ja",
+          "url": "https://twitter.com/search?q=%23SEAvsPHI",
           "platform": "X/Twitter"
         },
         {
-          "title": "Maximo Adams",
+          "title": "Saquon",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Maximo%20Adams",
+          "url": "https://twitter.com/search?q=Saquon",
+          "platform": "X/Twitter"
+        },
+        {
+          "title": "Malachi Moreno",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=Malachi%20Moreno",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "colin simmons",
-          "traffic": "200",
+          "title": "bulls vs mavericks",
+          "traffic": "10000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "rosie o'donnell",
-          "traffic": "2000",
+          "title": "charbonnet",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "jack nicklaus",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "cam coleman",
+          "title": "nc state vs ole miss",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "stephenville football",
-          "traffic": "500",
+          "title": "sfa vs montana state",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "bryan battle",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "rasean jones",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "wisconsin vs auburn",
+          "title": "jsn",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "harding football",
-          "traffic": "2000",
+          "title": "rashid shaheed",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "will muschamp",
+          "title": "tom izzo",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "meghan, duchess of sussex",
           "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "aj epenesa",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "jonathan jones",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
