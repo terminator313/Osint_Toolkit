@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:38:25.930589+00:00",
+  "updatedAt": "2026-12-20T16:49:34.392127+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#True5GxTeeTeeGraduation",
+          "title": "#AskFFT",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23True5GxTeeTeeGraduation",
+          "url": "https://twitter.com/search?q=%23AskFFT",
           "platform": "X/Twitter"
         },
         {
-          "title": "#AEWWorldsEnd",
+          "title": "#SeductiveSunday",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23AEWWorldsEnd",
+          "url": "https://twitter.com/search?q=%23SeductiveSunday",
           "platform": "X/Twitter"
         },
         {
-          "title": "#TeeTeeGraduationCelebration",
+          "title": "#SundayVibes",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23TeeTeeGraduationCelebration",
+          "url": "https://twitter.com/search?q=%23SundayVibes",
           "platform": "X/Twitter"
         },
         {
-          "title": "Castellanos",
+          "title": "Antti Niemi",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Castellanos",
+          "url": "https://twitter.com/search?q=Antti%20Niemi",
           "platform": "X/Twitter"
         },
         {
-          "title": "Caleb",
+          "title": "La Granja VIP",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Caleb",
+          "url": "https://twitter.com/search?q=La%20Granja%20VIP",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "fiorentina vs bologna",
+          "title": "tzolis",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "what football games are on today",
+          "traffic": "10000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "jaguars backup qb",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "england vs south africa",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "retirement",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "apple iphone settlement",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "epstein files released",
+          "title": "annie potts",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "eng vs sa",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "israel iran war",
+          "title": "sigourney weaver",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "football scores",
+          "title": "kerch bridge railway arch damage",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "union berlin vs hoffenheim",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "jay glazer",
           "traffic": "5000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "anna kournikova",
-          "traffic": "100",
+          "title": "king charles gift andrew mountbatten-windsor",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "heather locklear",
-          "traffic": "1000",
+          "title": "antonio williams",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
