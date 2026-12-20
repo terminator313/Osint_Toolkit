@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:26:52.453553+00:00",
+  "updatedAt": "2026-12-20T23:45:47.288655+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -26,15 +26,9 @@
           "platform": "X/Twitter"
         },
         {
-          "title": "#BigBlue",
+          "title": "#RaiseHail",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23BigBlue",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "#Bengals",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23Bengals",
+          "url": "https://twitter.com/search?q=%23RaiseHail",
           "platform": "X/Twitter"
         },
         {
@@ -44,9 +38,15 @@
           "platform": "X/Twitter"
         },
         {
-          "title": "#DawgPound",
+          "title": "#BigBlue",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23DawgPound",
+          "url": "https://twitter.com/search?q=%23BigBlue",
+          "platform": "X/Twitter"
+        },
+        {
+          "title": "Bucs",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=Bucs",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "suns vs grizzlies",
-          "traffic": "2000",
+          "title": "breece hall",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "seth mcgowan",
+          "title": "courtland sutton",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "iran war",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "waymo",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "municipal - xelajú mc",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "mendoza raiders",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "virginia vs uconn",
-          "traffic": "2000",
+          "title": "harrison wallace",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "gary player",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "audric estime",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "pierre-emerick aubameyang",
+          "title": "lilly",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "atalanta",
+          "title": "mers",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "brad idzik",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "baywatch 2027",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "sonny styles",
-          "traffic": "2000",
+          "title": "thunder vs hawks",
+          "traffic": "5000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
