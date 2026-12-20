@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:49:34.392127+00:00",
+  "updatedAt": "2026-12-20T20:26:52.453553+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#AskFFT",
+          "title": "#KeepPounding",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23AskFFT",
+          "url": "https://twitter.com/search?q=%23KeepPounding",
           "platform": "X/Twitter"
         },
         {
-          "title": "#SeductiveSunday",
+          "title": "#BigBlue",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SeductiveSunday",
+          "url": "https://twitter.com/search?q=%23BigBlue",
           "platform": "X/Twitter"
         },
         {
-          "title": "#SundayVibes",
+          "title": "#Bengals",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SundayVibes",
+          "url": "https://twitter.com/search?q=%23Bengals",
           "platform": "X/Twitter"
         },
         {
-          "title": "Antti Niemi",
+          "title": "#HereWeGo",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Antti%20Niemi",
+          "url": "https://twitter.com/search?q=%23HereWeGo",
           "platform": "X/Twitter"
         },
         {
-          "title": "La Granja VIP",
+          "title": "#DawgPound",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=La%20Granja%20VIP",
+          "url": "https://twitter.com/search?q=%23DawgPound",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "tzolis",
-          "traffic": "1000",
+          "title": "suns vs grizzlies",
+          "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "what football games are on today",
-          "traffic": "10000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "jaguars backup qb",
+          "title": "seth mcgowan",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "annie potts",
+          "title": "virginia vs uconn",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "gary player",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "sigourney weaver",
+          "title": "audric estime",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "pierre-emerick aubameyang",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "kerch bridge railway arch damage",
+          "title": "atalanta",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "brad idzik",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "union berlin vs hoffenheim",
-          "traffic": "200",
+          "title": "baywatch 2027",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "jay glazer",
-          "traffic": "5000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "king charles gift andrew mountbatten-windsor",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "antonio williams",
-          "traffic": "200",
+          "title": "sonny styles",
+          "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
