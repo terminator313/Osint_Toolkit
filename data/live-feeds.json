@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:37:30.933200+00:00",
+  "updatedAt": "2026-12-21T20:47:32.895320+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,15 +20,9 @@
       "status": "ok",
       "items": [
         {
-          "title": "#CapCutxMassive",
+          "title": "#AEWRevolution",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23CapCutxMassive",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "#ToddGarnerNewFilm",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23ToddGarnerNewFilm",
+          "url": "https://twitter.com/search?q=%23AEWRevolution",
           "platform": "X/Twitter"
         },
         {
@@ -38,15 +32,21 @@
           "platform": "X/Twitter"
         },
         {
-          "title": "Jersey Boys",
+          "title": "#IDontWantToOverreactBUT",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Jersey%20Boys",
+          "url": "https://twitter.com/search?q=%23IDontWantToOverreactBUT",
           "platform": "X/Twitter"
         },
         {
-          "title": "Robyn",
+          "title": "Welbeck",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Robyn",
+          "url": "https://twitter.com/search?q=Welbeck",
+          "platform": "X/Twitter"
+        },
+        {
+          "title": "Panamá",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=Panam%C3%A1",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "school delays",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "wnba",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "indiana fever",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "buffalo bills news",
-          "traffic": "5000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "ukraine news",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "ted lasso",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "school closings and delays",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "易炼红",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "yemen",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "epstein files released",
+          "title": "payton gendron",
           "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "post office closed federal holidays",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "kanye west",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "will howard steelers",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "49ers chiefs week 16 preview",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "mls draft",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "country music",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "drew allar",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "mls superdraft",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "bryce underwood",
+          "traffic": "5000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
