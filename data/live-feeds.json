@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T03:57:56.226500+00:00",
+  "updatedAt": "2026-12-21T11:37:30.933200+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,9 +20,15 @@
       "status": "ok",
       "items": [
         {
-          "title": "#TheGildedAge",
+          "title": "#CapCutxMassive",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23TheGildedAge",
+          "url": "https://twitter.com/search?q=%23CapCutxMassive",
+          "platform": "X/Twitter"
+        },
+        {
+          "title": "#ToddGarnerNewFilm",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=%23ToddGarnerNewFilm",
           "platform": "X/Twitter"
         },
         {
@@ -32,21 +38,15 @@
           "platform": "X/Twitter"
         },
         {
-          "title": "#Skol",
+          "title": "Jersey Boys",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23Skol",
+          "url": "https://twitter.com/search?q=Jersey%20Boys",
           "platform": "X/Twitter"
         },
         {
-          "title": "#OnePride",
+          "title": "Robyn",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23OnePride",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "Lions",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=Lions",
+          "url": "https://twitter.com/search?q=Robyn",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "colorado avalanche",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "kelvin sheppard",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "prince",
-          "traffic": "10000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "nevada basketball",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "beyoncé",
+          "title": "school delays",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "byron murphy",
+          "title": "wnba",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "indiana fever",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "barry sanders",
-          "traffic": "1000",
+          "title": "buffalo bills news",
+          "traffic": "5000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "openai bsd conjecture",
+          "title": "ukraine news",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "ted lasso",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "school closings and delays",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "易炼红",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "yemen",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "epstein files released",
           "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "norwegian cruise line",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "taylor sheridan tulsa king spin-off",
-          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
