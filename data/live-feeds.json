@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:16:31.747229+00:00",
+  "updatedAt": "2026-12-23T02:42:42.642145+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#SeasonsOfRTX",
+          "title": "#okwx",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SeasonsOfRTX",
+          "url": "https://twitter.com/search?q=%23okwx",
           "platform": "X/Twitter"
         },
         {
-          "title": "#texastwt",
+          "title": "#LightningStrikes",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23texastwt",
+          "url": "https://twitter.com/search?q=%23LightningStrikes",
           "platform": "X/Twitter"
         },
         {
-          "title": "#OlandriaxFashionMagazine",
+          "title": "#californiatwt",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23OlandriaxFashionMagazine",
+          "url": "https://twitter.com/search?q=%23californiatwt",
           "platform": "X/Twitter"
         },
         {
-          "title": "Congratulations Elon",
+          "title": "Matthew Schaefer",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Congratulations%20Elon",
+          "url": "https://twitter.com/search?q=Matthew%20Schaefer",
           "platform": "X/Twitter"
         },
         {
-          "title": "Lee Know",
+          "title": "Shannon Brown",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Lee%20Know",
+          "url": "https://twitter.com/search?q=Shannon%20Brown",
           "platform": "X/Twitter"
         }
       ],
@@ -56,52 +56,52 @@
       "status": "ok",
       "items": [
         {
-          "title": "max johnson",
-          "traffic": "500",
+          "title": "fox news",
+          "traffic": "10000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "brian burns",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "school closings mn",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "social security benefit cuts forecast",
+          "title": "news",
           "traffic": "5000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "full moon december",
+          "title": "anthony davis",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "roberto clemente",
-          "traffic": "200",
+          "title": "oklahoma tornado warning",
+          "traffic": "10000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "bam margera",
+          "title": "abc news",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "al pacino",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "andy cohen",
-          "traffic": "200",
+          "title": "breaking news",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "stony brook basketball",
-          "traffic": "200",
+          "title": "variety",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "liga portugal",
+          "title": "blizzard",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "purdue fort wayne mastodons men's basketball vs wisconsin badgers men's basketball",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
