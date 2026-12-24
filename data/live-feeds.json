@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:52:57.428796+00:00",
+  "updatedAt": "2026-12-24T02:13:55.728463+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
+          "title": "#AEWDynamite",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=%23AEWDynamite",
+          "platform": "X/Twitter"
+        },
+        {
           "title": "#PENNSYLVANIATWT",
           "metric": "Trend",
           "url": "https://twitter.com/search?q=%23PENNSYLVANIATWT",
           "platform": "X/Twitter"
         },
         {
-          "title": "#santaladon",
+          "title": "#AEWHolidayBash",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23santaladon",
+          "url": "https://twitter.com/search?q=%23AEWHolidayBash",
           "platform": "X/Twitter"
         },
         {
-          "title": "#PMSLive",
+          "title": "Kingston",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23PMSLive",
+          "url": "https://twitter.com/search?q=Kingston",
           "platform": "X/Twitter"
         },
         {
-          "title": "Cybercab",
+          "title": "Keyshawn Hall",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Cybercab",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "PG-13",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=PG-13",
+          "url": "https://twitter.com/search?q=Keyshawn%20Hall",
           "platform": "X/Twitter"
         }
       ],
@@ -56,52 +56,52 @@
       "status": "ok",
       "items": [
         {
-          "title": "tank bigsby",
+          "title": "love actually cast",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "nuggets vs lakers",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "legend of vox machina season 5",
+          "title": "anthropic shadow company ai",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "will shipley",
+          "title": "alperen sengun",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "eagles depth chart 2026",
+          "title": "kalen deboer dl coach hire",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "saquon barkley",
-          "traffic": "2000",
+          "title": "amen thompson",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "lawyer",
-          "traffic": "2000",
+          "title": "clima para amanhã",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "poe 2 patch notes",
+          "title": "kareem abdul-jabbar",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "why did taylor swift give cash gifts to arrowhead stadium workers",
+          "title": "shai gilgeous-alexander",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "boise state vs new mexico",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "judge halts somali refugee removal",
+          "title": "keyshawn hall",
           "traffic": "5000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
