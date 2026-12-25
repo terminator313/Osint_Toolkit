@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T09:19:31.958447+00:00",
+  "updatedAt": "2026-12-25T16:44:19.984399+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#PValley",
+          "title": "#FursuitFriday",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23PValley",
+          "url": "https://twitter.com/search?q=%23FursuitFriday",
           "platform": "X/Twitter"
         },
         {
-          "title": "#HarryPotter",
+          "title": "#BetrPicks",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23HarryPotter",
+          "url": "https://twitter.com/search?q=%23BetrPicks",
           "platform": "X/Twitter"
         },
         {
-          "title": "#XmasInSilvernia",
+          "title": "#LastFourWatched",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23XmasInSilvernia",
+          "url": "https://twitter.com/search?q=%23LastFourWatched",
           "platform": "X/Twitter"
         },
         {
-          "title": "Jake Paul",
+          "title": "Go Pack Go",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Jake%20Paul",
+          "url": "https://twitter.com/search?q=Go%20Pack%20Go",
           "platform": "X/Twitter"
         },
         {
-          "title": "frank ocean",
+          "title": "Russian Kh-101",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=frank%20ocean",
+          "url": "https://twitter.com/search?q=Russian%20Kh-101",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "terremoto",
-          "traffic": "2000",
+          "title": "netflix",
+          "traffic": "5000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "star wars",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "coach",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "meta glasses",
+          "title": "earthquake san ramon",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "shakira",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "prison break",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "lakers vs 76ers",
+          "title": "draftkings",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "chris henchy arrested",
-          "traffic": "500",
+          "title": "nfl games",
+          "traffic": "50000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "san francisco weather",
+          "title": "trump christmas post",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "elizabeth hurley",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "emma watson",
+          "title": "football on today",
+          "traffic": "10000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "fantasy football rankings",
           "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "los angeles dodgers",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "nba schedule today",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
