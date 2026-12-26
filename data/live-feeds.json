@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:55:20.401914+00:00",
+  "updatedAt": "2026-12-26T23:23:34.034090+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#girljunk",
+          "title": "#CINvsIND",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23girljunk",
+          "url": "https://twitter.com/search?q=%23CINvsIND",
           "platform": "X/Twitter"
         },
         {
-          "title": "#Caturday",
+          "title": "#WhoDey",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23Caturday",
+          "url": "https://twitter.com/search?q=%23WhoDey",
           "platform": "X/Twitter"
         },
         {
-          "title": "#YNWA",
+          "title": "#ForTheShoe",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23YNWA",
+          "url": "https://twitter.com/search?q=%23ForTheShoe",
           "platform": "X/Twitter"
         },
         {
-          "title": "China and Russia",
+          "title": "Castro",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=China%20and%20Russia",
+          "url": "https://twitter.com/search?q=Castro",
           "platform": "X/Twitter"
         },
         {
-          "title": "Fenway Bowl",
+          "title": "Belichick",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Fenway%20Bowl",
+          "url": "https://twitter.com/search?q=Belichick",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "hornets vs hawks",
-          "traffic": "2000",
+          "title": "islanders vs bruins",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "illinois vs unc",
-          "traffic": "20000",
+          "title": "penguins vs hurricanes",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "nascar",
-          "traffic": "2000",
+          "title": "red wings vs predators",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "newcastle vs man city",
-          "traffic": "20000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "trae young",
+          "title": "january weather forecast",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "wasabi fenway bowl",
+          "title": "raptors vs magic",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "jevon kearse",
+          "title": "hbo max sci-fi series",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "chiquita canyon landfill state emergency",
-          "traffic": "500",
+          "title": "netflix new releases",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "anthropic claude biological hypotheses flaws",
-          "traffic": "2000",
+          "title": "zac taylor",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "walter payton man of the year",
-          "traffic": "500",
+          "title": "aaron nesmith",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "don coleman",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
