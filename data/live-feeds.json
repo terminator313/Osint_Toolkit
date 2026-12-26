@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:48:54.451732+00:00",
+  "updatedAt": "2026-12-26T02:01:03.722770+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#GBvsCHI",
+          "title": "#BUFvsDEN",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23GBvsCHI",
+          "url": "https://twitter.com/search?q=%23BUFvsDEN",
           "platform": "X/Twitter"
         },
         {
-          "title": "#GoPackGo",
+          "title": "#Seahawks",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23GoPackGo",
+          "url": "https://twitter.com/search?q=%23Seahawks",
           "platform": "X/Twitter"
         },
         {
-          "title": "#BearDown",
+          "title": "#LARvsSEA",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23BearDown",
+          "url": "https://twitter.com/search?q=%23LARvsSEA",
           "platform": "X/Twitter"
         },
         {
-          "title": "Luther Burden",
+          "title": "#NFLChristmas",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Luther%20Burden",
+          "url": "https://twitter.com/search?q=%23NFLChristmas",
           "platform": "X/Twitter"
         },
         {
-          "title": "Jaylon Johnson",
+          "title": "#ThrowTheBallUp",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Jaylon%20Johnson",
+          "url": "https://twitter.com/search?q=%23ThrowTheBallUp",
           "platform": "X/Twitter"
         }
       ],
@@ -56,52 +56,52 @@
       "status": "ok",
       "items": [
         {
-          "title": "hailee steinfeld",
-          "traffic": "5000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "melanie collins",
+          "title": "clima para amanhã",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "gary trent jr",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "joe brady",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "denver colorado weather",
+          "title": "rudy gobert",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "mile high stadium",
+          "title": "wolves",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "myles garrett",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "jaxon smith njigba",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "aday mara",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "rhobh bozoma saint john fall",
+          "title": "daniel rigby",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "toni costa",
-          "traffic": "200",
+          "title": "lamelo ball",
+          "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "bears nfl standings",
-          "traffic": "50000",
+          "title": "sean mcvay",
+          "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "jaylen waddle",
+          "title": "doj epstein files",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
