@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:01:03.722770+00:00",
+  "updatedAt": "2026-12-26T08:54:13.999144+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#BUFvsDEN",
+          "title": "#FirstNewYearWithMyPlanet",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23BUFvsDEN",
+          "url": "https://twitter.com/search?q=%23FirstNewYearWithMyPlanet",
           "platform": "X/Twitter"
         },
         {
-          "title": "#Seahawks",
+          "title": "#SmackDown",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23Seahawks",
+          "url": "https://twitter.com/search?q=%23SmackDown",
           "platform": "X/Twitter"
         },
         {
-          "title": "#LARvsSEA",
+          "title": "#hawaiitwt",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23LARvsSEA",
+          "url": "https://twitter.com/search?q=%23hawaiitwt",
           "platform": "X/Twitter"
         },
         {
-          "title": "#NFLChristmas",
+          "title": "Danhausen",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23NFLChristmas",
+          "url": "https://twitter.com/search?q=Danhausen",
           "platform": "X/Twitter"
         },
         {
-          "title": "#ThrowTheBallUp",
+          "title": "Buffalo",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23ThrowTheBallUp",
+          "url": "https://twitter.com/search?q=Buffalo",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "clima para amanhã",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "rudy gobert",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "wolves",
+          "title": "clavicular",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "myles garrett",
-          "traffic": "2000",
+          "title": "artificial intelligence",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "jaxon smith njigba",
-          "traffic": "2000",
+          "title": "ascendia online codes",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "aday mara",
-          "traffic": "500",
+          "title": "x-men",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "daniel rigby",
+          "title": "sa vs eng",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "noah jupe",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "lamelo ball",
-          "traffic": "2000",
+          "title": "the rookie",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "sean mcvay",
-          "traffic": "2000",
+          "title": "911",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "doj epstein files",
-          "traffic": "1000",
+          "title": "seattle mariners",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "kick",
+          "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
