@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T02:42:57.433157+00:00",
+  "updatedAt": "2026-12-27T09:48:53.798187+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,9 +20,15 @@
       "status": "ok",
       "items": [
         {
-          "title": "#SKOL",
+          "title": "#SeedanceOnScreen",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SKOL",
+          "url": "https://twitter.com/search?q=%23SeedanceOnScreen",
+          "platform": "X/Twitter"
+        },
+        {
+          "title": "#Skol",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=%23Skol",
           "platform": "X/Twitter"
         },
         {
@@ -32,21 +38,15 @@
           "platform": "X/Twitter"
         },
         {
-          "title": "#AEWCollision",
+          "title": "Kevin O&#39;Connell",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23AEWCollision",
+          "url": "https://twitter.com/search?q=Kevin%20O&#39;Connell",
           "platform": "X/Twitter"
         },
         {
-          "title": "Kwanzaa",
+          "title": "Kyler",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Kwanzaa",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "#WASvsMIN",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23WASvsMIN",
+          "url": "https://twitter.com/search?q=Kyler",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "grizzlies vs clippers",
-          "traffic": "500",
+          "title": "prison break",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "michael j fox",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "sydney airport curfew flight diverted",
+          "title": "khloe kardashian new kittens",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "golden knights vs sharks",
-          "traffic": "1000",
+          "title": "nicki minaj",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "mandy moore",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "mammoth vs kings",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "hagrid actor",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "hugh grant",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "druski",
+          "title": "pluto tv",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "star trek picard sequel update",
-          "traffic": "500",
+          "title": "the rookie",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "kanye west",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "zac efron",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "ai mathematics",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "noah jupe",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "countries",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
