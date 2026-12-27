@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:46:58.707592+00:00",
+  "updatedAt": "2026-12-27T21:14:39.906492+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#AskFFT",
+          "title": "#HereWeGo",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23AskFFT",
+          "url": "https://twitter.com/search?q=%23HereWeGo",
           "platform": "X/Twitter"
         },
         {
-          "title": "#iskadiyebiri",
+          "title": "#JetUp",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23iskadiyebiri",
+          "url": "https://twitter.com/search?q=%23JetUp",
           "platform": "X/Twitter"
         },
         {
-          "title": "#COVCHE",
+          "title": "#CARvsPIT",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23COVCHE",
+          "url": "https://twitter.com/search?q=%23CARvsPIT",
           "platform": "X/Twitter"
         },
         {
-          "title": "Senado",
+          "title": "#DawgPound",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Senado",
+          "url": "https://twitter.com/search?q=%23DawgPound",
           "platform": "X/Twitter"
         },
         {
-          "title": "Restrepo",
+          "title": "Merino",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Restrepo",
+          "url": "https://twitter.com/search?q=Merino",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "mark ingram",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "princess",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "sunday football games",
-          "traffic": "20000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "marcus rashford",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "liga de campeones de la afc",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "fp-5 flamingo",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "is amon ra st brown playing",
+          "title": "nfl mock draft",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "marketwatch",
+          "title": "denzel ward",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "kaytron allen",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "mike tomlin",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "nfl draft order 2027",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "the take netflix",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "deshaun watson",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "sineth jayawardena",
+          "title": "michael pittman jr",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "atomic energy organization of iran",
+          "title": "cupertino",
           "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "behren morton",
+          "traffic": "5000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
