@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:23:34.034090+00:00",
+  "updatedAt": "2026-12-27T02:42:57.433157+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#CINvsIND",
+          "title": "#SKOL",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23CINvsIND",
+          "url": "https://twitter.com/search?q=%23SKOL",
           "platform": "X/Twitter"
         },
         {
-          "title": "#WhoDey",
+          "title": "#RaiseHail",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23WhoDey",
+          "url": "https://twitter.com/search?q=%23RaiseHail",
           "platform": "X/Twitter"
         },
         {
-          "title": "#ForTheShoe",
+          "title": "#AEWCollision",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23ForTheShoe",
+          "url": "https://twitter.com/search?q=%23AEWCollision",
           "platform": "X/Twitter"
         },
         {
-          "title": "Castro",
+          "title": "Kwanzaa",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Castro",
+          "url": "https://twitter.com/search?q=Kwanzaa",
           "platform": "X/Twitter"
         },
         {
-          "title": "Belichick",
+          "title": "#WASvsMIN",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Belichick",
+          "url": "https://twitter.com/search?q=%23WASvsMIN",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "islanders vs bruins",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "penguins vs hurricanes",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "red wings vs predators",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "january weather forecast",
+          "title": "grizzlies vs clippers",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "raptors vs magic",
-          "traffic": "2000",
+          "title": "michael j fox",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "hbo max sci-fi series",
+          "title": "sydney airport curfew flight diverted",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "golden knights vs sharks",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "mandy moore",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "mammoth vs kings",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "netflix new releases",
+          "title": "hagrid actor",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "hugh grant",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "druski",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "zac taylor",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "aaron nesmith",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "don coleman",
-          "traffic": "200",
+          "title": "star trek picard sequel update",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
