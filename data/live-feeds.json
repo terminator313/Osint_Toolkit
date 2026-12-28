@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:14:39.906492+00:00",
+  "updatedAt": "2026-12-28T01:28:03.049922+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#HereWeGo",
+          "title": "#SFvsKC",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23HereWeGo",
+          "url": "https://twitter.com/search?q=%23SFvsKC",
           "platform": "X/Twitter"
         },
         {
-          "title": "#JetUp",
+          "title": "#FTTB",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23JetUp",
+          "url": "https://twitter.com/search?q=%23FTTB",
           "platform": "X/Twitter"
         },
         {
-          "title": "#CARvsPIT",
+          "title": "#BaddiesGoneWildCancun",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23CARvsPIT",
+          "url": "https://twitter.com/search?q=%23BaddiesGoneWildCancun",
           "platform": "X/Twitter"
         },
         {
-          "title": "#DawgPound",
+          "title": "JJ Watt",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23DawgPound",
+          "url": "https://twitter.com/search?q=JJ%20Watt",
           "platform": "X/Twitter"
         },
         {
-          "title": "Merino",
+          "title": "Shedeur",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Merino",
+          "url": "https://twitter.com/search?q=Shedeur",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "nfl mock draft",
+          "title": "grizzlies vs lakers",
+          "traffic": "5000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "where to watch cowboys game",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "denzel ward",
+          "title": "76ers vs clippers",
+          "traffic": "10000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "human towers 60 minutes",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "kaytron allen",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "mike tomlin",
+          "title": "top 5 news",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "nfl draft order 2027",
+          "title": "kate beckinsale",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "ricky alvarez",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "dak prescott",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "the take netflix",
-          "traffic": "1000",
+          "title": "new stranger things release 2028",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "deshaun watson",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "michael pittman jr",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "cupertino",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "behren morton",
-          "traffic": "5000",
+          "title": "somalia",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
