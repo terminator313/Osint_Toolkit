@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:28:03.049922+00:00",
+  "updatedAt": "2026-12-28T08:42:47.712729+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#SFvsKC",
+          "title": "#JSN4MVP",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23SFvsKC",
+          "url": "https://twitter.com/search?q=%23JSN4MVP",
           "platform": "X/Twitter"
         },
         {
-          "title": "#FTTB",
+          "title": "#Cuba",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23FTTB",
+          "url": "https://twitter.com/search?q=%23Cuba",
           "platform": "X/Twitter"
         },
         {
-          "title": "#BaddiesGoneWildCancun",
+          "title": "#DUUUVAL",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23BaddiesGoneWildCancun",
+          "url": "https://twitter.com/search?q=%23DUUUVAL",
           "platform": "X/Twitter"
         },
         {
-          "title": "JJ Watt",
+          "title": "Trevor Lawrence",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=JJ%20Watt",
+          "url": "https://twitter.com/search?q=Trevor%20Lawrence",
           "platform": "X/Twitter"
         },
         {
-          "title": "Shedeur",
+          "title": "#JAXvsDAL",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Shedeur",
+          "url": "https://twitter.com/search?q=%23JAXvsDAL",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "grizzlies vs lakers",
-          "traffic": "5000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "where to watch cowboys game",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "76ers vs clippers",
-          "traffic": "10000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "human towers 60 minutes",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "top 5 news",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "kate beckinsale",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "ricky alvarez",
+          "title": "war",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "dak prescott",
-          "traffic": "1000",
+          "title": "微博",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "new stranger things release 2028",
+          "title": "politico",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "the guardian",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "ozempic",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "ataque a cuba",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "firefly wedding",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "美国打击古巴",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "somalia",
-          "traffic": "500",
+          "title": "raul castro",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "nbc",
+          "traffic": "5000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
