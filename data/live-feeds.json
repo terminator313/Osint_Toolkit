@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:45:24.524177+00:00",
+  "updatedAt": "2026-12-29T10:25:34.760493+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,21 +20,15 @@
       "status": "ok",
       "items": [
         {
-          "title": "#WWERaw",
+          "title": "#STARDOM",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23WWERaw",
+          "url": "https://twitter.com/search?q=%23STARDOM",
           "platform": "X/Twitter"
         },
         {
-          "title": "#NYGvsDET",
+          "title": "#dragula",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23NYGvsDET",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "#BigBlue",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23BigBlue",
+          "url": "https://twitter.com/search?q=%23dragula",
           "platform": "X/Twitter"
         },
         {
@@ -44,9 +38,15 @@
           "platform": "X/Twitter"
         },
         {
-          "title": "Darius Washington",
+          "title": "Finger",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Darius%20Washington",
+          "url": "https://twitter.com/search?q=Finger",
+          "platform": "X/Twitter"
+        },
+        {
+          "title": "#NYGvsDET",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=%23NYGvsDET",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "timberwolves vs nuggets",
+          "title": "lake tahoe weather",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "nfc east",
-          "traffic": "5000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "mvp race nfl",
+          "title": "南大碎尸案",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "oregon ducks football",
-          "traffic": "500",
+          "title": "mona kimura",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "rose bowl 2027",
-          "traffic": "2000",
+          "title": "snowfall",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "primetime",
-          "traffic": "500",
+          "title": "blueface",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "u of a basketball",
+          "title": "joseph zada",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "ben johnson lineup change impact",
-          "traffic": "500",
+          "title": "daredevil",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "the rookie north",
-          "traffic": "500",
+          "title": "seahawks playoff picture after lions",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "payton pritchard",
-          "traffic": "500",
+          "title": "sofia vergara",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "mlb lockout",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
