@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:12:49.071469+00:00",
+  "updatedAt": "2026-12-29T23:51:03.411226+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#HappyBirthdayTaehyung",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23HappyBirthdayTaehyung",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "#TaehyungBornToVLoved",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23TaehyungBornToVLoved",
-          "platform": "X/Twitter"
-        },
-        {
           "title": "#PopTartsBowl",
           "metric": "Trend",
           "url": "https://twitter.com/search?q=%23PopTartsBowl",
           "platform": "X/Twitter"
         },
         {
-          "title": "Reggie Wayne",
+          "title": "#DubNation",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Reggie%20Wayne",
+          "url": "https://twitter.com/search?q=%23DubNation",
           "platform": "X/Twitter"
         },
         {
-          "title": "South Carolina",
+          "title": "#COYS",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=South%20Carolina",
+          "url": "https://twitter.com/search?q=%23COYS",
+          "platform": "X/Twitter"
+        },
+        {
+          "title": "Palmer",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=Palmer",
+          "platform": "X/Twitter"
+        },
+        {
+          "title": "Adem Bona",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=Adem%20Bona",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "is drew mestemaker playing today",
-          "traffic": "200",
+          "title": "illini basketball",
+          "traffic": "10000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "bryson dechambeau",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "ken anderson",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "wrexham vs blackburn rovers",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "george kittle on kyle shanahan",
+          "title": "joseph culp avengers doomsday cameo",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "virginia vs clemson",
-          "traffic": "5000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "trump administration electricity grid orders",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "nba trade ideas kyrie irving",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "raúl castro",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "bowl game schedule",
+          "title": "world juniors",
           "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "mrbeast one billion views earnings",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "sc state vs south carolina",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "fireworks",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "israel prime minister residence",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "bowl games",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "mike gundy",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "grand jury",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
