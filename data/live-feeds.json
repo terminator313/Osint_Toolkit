@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:36:07.846092+00:00",
+  "updatedAt": "2026-12-30T20:02:26.566117+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#PopTartsBowl",
+          "title": "#GatorBowl",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23PopTartsBowl",
+          "url": "https://twitter.com/search?q=%23GatorBowl",
           "platform": "X/Twitter"
         },
         {
-          "title": "#JSN4MVP",
+          "title": "#FULARS",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23JSN4MVP",
+          "url": "https://twitter.com/search?q=%23FULARS",
           "platform": "X/Twitter"
         },
         {
-          "title": "#ZeeNuNewxICONSIAM27",
+          "title": "#MUNSUN",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23ZeeNuNewxICONSIAM27",
+          "url": "https://twitter.com/search?q=%23MUNSUN",
           "platform": "X/Twitter"
         },
         {
-          "title": "ZNN COUNTDOWN ICONSIAM",
+          "title": "Vanney",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=ZNN%20COUNTDOWN%20ICONSIAM",
+          "url": "https://twitter.com/search?q=Vanney",
           "platform": "X/Twitter"
         },
         {
-          "title": "Oklahoma State",
+          "title": "Music City Bowl",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Oklahoma%20State",
+          "url": "https://twitter.com/search?q=Music%20City%20Bowl",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "lindsay clancy",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "dylan dreyer",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "people",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "donner pass",
-          "traffic": "5000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "rose bowl weather",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "fencing",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "jonathan haight",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "sixers schedule",
+          "title": "man u",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "penn state football",
+          "title": "guantánamo",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "transfer portal 2027",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "jonah jackson",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "epl",
+          "traffic": "5000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "premier league schedule",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "marcus rashford",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "погода",
-          "traffic": "200",
+          "title": "aston villa vs liverpool",
+          "traffic": "5000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "ipswich town vs chelsea",
+          "traffic": "5000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "2028 honda crv",
+          "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
