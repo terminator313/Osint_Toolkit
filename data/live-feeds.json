@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:51:03.411226+00:00",
+  "updatedAt": "2026-12-30T04:57:03.251165+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -26,27 +26,27 @@
           "platform": "X/Twitter"
         },
         {
-          "title": "#DubNation",
+          "title": "#WWENXT",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23DubNation",
+          "url": "https://twitter.com/search?q=%23WWENXT",
           "platform": "X/Twitter"
         },
         {
-          "title": "#COYS",
+          "title": "#MFFL",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23COYS",
+          "url": "https://twitter.com/search?q=%23MFFL",
           "platform": "X/Twitter"
         },
         {
-          "title": "Palmer",
+          "title": "Houston",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Palmer",
+          "url": "https://twitter.com/search?q=Houston",
           "platform": "X/Twitter"
         },
         {
-          "title": "Adem Bona",
+          "title": "Jalen Lott",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Adem%20Bona",
+          "url": "https://twitter.com/search?q=Jalen%20Lott",
           "platform": "X/Twitter"
         }
       ],
@@ -56,52 +56,52 @@
       "status": "ok",
       "items": [
         {
-          "title": "illini basketball",
-          "traffic": "10000",
+          "title": "brad keselowski",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "joseph culp avengers doomsday cameo",
+          "title": "zach lavine",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "california storms flooding",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "fred vanvleet",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "darius acuff jr.",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "san jose weather",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "wayne gretzky",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "world juniors",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "mrbeast one billion views earnings",
+          "title": "burt reynolds",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "sc state vs south carolina",
+          "title": "diogenes vinicius",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "fireworks",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "israel prime minister residence",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "bowl games",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "mike gundy",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "grand jury",
+          "title": "sengun",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
