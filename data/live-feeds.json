@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:12:42.871315+00:00",
+  "updatedAt": "2026-12-31T08:18:41.610728+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#WeAre",
+          "title": "#RIZIN",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23WeAre",
+          "url": "https://twitter.com/search?q=%23RIZIN",
           "platform": "X/Twitter"
         },
         {
-          "title": "#MusicCityBowl",
+          "title": "#FiestaBowl",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23MusicCityBowl",
+          "url": "https://twitter.com/search?q=%23FiestaBowl",
           "platform": "X/Twitter"
         },
         {
-          "title": "#PSUvsUK",
+          "title": "#GoKingsGo",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23PSUvsUK",
+          "url": "https://twitter.com/search?q=%23GoKingsGo",
           "platform": "X/Twitter"
         },
         {
-          "title": "Trey Nyoni",
+          "title": "Communist Control Act",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Trey%20Nyoni",
+          "url": "https://twitter.com/search?q=Communist%20Control%20Act",
           "platform": "X/Twitter"
         },
         {
-          "title": "Utes",
+          "title": "Drew Timme",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Utes",
+          "url": "https://twitter.com/search?q=Drew%20Timme",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "youtubetv",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "heisman trophy",
+          "title": "austin butler",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "wizards - raptors",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "fetterman comments on abdul el-sayed",
-          "traffic": "200",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "youtube tv",
-          "traffic": "5000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "harry hamlin",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "michael porter jr",
+          "title": "surgeon",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "joe rogan",
+          "title": "lake tahoe snow storm",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "bar",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "harry potter episode 3",
-          "traffic": "200",
+          "title": "alix earle",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "duke vs georgia tech",
+          "title": "hotel",
           "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "new year's eve 2027",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "market",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "ravens vs bengals",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "aquaman",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
