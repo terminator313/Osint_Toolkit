@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:02:26.566117+00:00",
+  "updatedAt": "2026-12-31T01:12:42.871315+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#GatorBowl",
+          "title": "#WeAre",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23GatorBowl",
+          "url": "https://twitter.com/search?q=%23WeAre",
           "platform": "X/Twitter"
         },
         {
-          "title": "#FULARS",
+          "title": "#MusicCityBowl",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23FULARS",
+          "url": "https://twitter.com/search?q=%23MusicCityBowl",
           "platform": "X/Twitter"
         },
         {
-          "title": "#MUNSUN",
+          "title": "#PSUvsUK",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23MUNSUN",
+          "url": "https://twitter.com/search?q=%23PSUvsUK",
           "platform": "X/Twitter"
         },
         {
-          "title": "Vanney",
+          "title": "Trey Nyoni",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Vanney",
+          "url": "https://twitter.com/search?q=Trey%20Nyoni",
           "platform": "X/Twitter"
         },
         {
-          "title": "Music City Bowl",
+          "title": "Utes",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Music%20City%20Bowl",
+          "url": "https://twitter.com/search?q=Utes",
           "platform": "X/Twitter"
         }
       ],
@@ -56,52 +56,52 @@
       "status": "ok",
       "items": [
         {
-          "title": "man u",
+          "title": "youtubetv",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "guantánamo",
+          "title": "heisman trophy",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "transfer portal 2027",
+          "title": "wizards - raptors",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "jonah jackson",
+          "title": "fetterman comments on abdul el-sayed",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "epl",
+          "title": "youtube tv",
           "traffic": "5000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "premier league schedule",
+          "title": "harry hamlin",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "marcus rashford",
+          "title": "michael porter jr",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "aston villa vs liverpool",
-          "traffic": "5000",
+          "title": "joe rogan",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "ipswich town vs chelsea",
-          "traffic": "5000",
+          "title": "harry potter episode 3",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "2028 honda crv",
+          "title": "duke vs georgia tech",
           "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
