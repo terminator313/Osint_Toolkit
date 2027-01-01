@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T11:38:00.963649+00:00",
+  "updatedAt": "2027-01-01T19:26:47.444854+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
+          "title": "#CottonBowl",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=%23CottonBowl",
+          "platform": "X/Twitter"
+        },
+        {
+          "title": "#GoIrish",
+          "metric": "Trend",
+          "url": "https://twitter.com/search?q=%23GoIrish",
+          "platform": "X/Twitter"
+        },
+        {
           "title": "#PValley",
           "metric": "Trend",
           "url": "https://twitter.com/search?q=%23PValley",
           "platform": "X/Twitter"
         },
         {
-          "title": "#californiatwt",
+          "title": "Joe Tessitore",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23californiatwt",
+          "url": "https://twitter.com/search?q=Joe%20Tessitore",
           "platform": "X/Twitter"
         },
         {
-          "title": "#RockinEve",
+          "title": "Jaden Greathouse",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23RockinEve",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "#WhoDey",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23WhoDey",
-          "platform": "X/Twitter"
-        },
-        {
-          "title": "Cedes",
-          "metric": "Trend",
-          "url": "https://twitter.com/search?q=Cedes",
+          "url": "https://twitter.com/search?q=Jaden%20Greathouse",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "home prices",
-          "traffic": "200",
+          "title": "bruins vs blackhawks",
+          "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "flash flood warning",
-          "traffic": "200",
+          "title": "the pitt season 3",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "housing market",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "movie times",
+          "title": "iowa vs mi state",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "jonesboro mayor donya sartor",
-          "traffic": "100",
+          "title": "jeff bezos ai workweek predictions",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "torrie wilson",
+          "title": "leeds vs everton",
+          "traffic": "2000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "brendan dassey",
+          "traffic": "1000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "ndsu football",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "tornado watch",
-          "traffic": "10000",
+          "title": "mcu r-rated film avengers doomsday",
+          "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "belinda bencic",
-          "traffic": "100",
+          "title": "spencer porath",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "the twin netflix",
-          "traffic": "100",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "chiefs standings after week 16",
-          "traffic": "200",
+          "title": "generational tobacco ban",
+          "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
