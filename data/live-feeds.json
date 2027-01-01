@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:03:15.688879+00:00",
+  "updatedAt": "2027-01-01T11:38:00.963649+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,21 +20,21 @@
       "status": "ok",
       "items": [
         {
-          "title": "#CNNNYE",
+          "title": "#PValley",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23CNNNYE",
+          "url": "https://twitter.com/search?q=%23PValley",
           "platform": "X/Twitter"
         },
         {
-          "title": "#OlandriaxRockinEve",
+          "title": "#californiatwt",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23OlandriaxRockinEve",
+          "url": "https://twitter.com/search?q=%23californiatwt",
           "platform": "X/Twitter"
         },
         {
-          "title": "#WinterClassic",
+          "title": "#RockinEve",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23WinterClassic",
+          "url": "https://twitter.com/search?q=%23RockinEve",
           "platform": "X/Twitter"
         },
         {
@@ -44,9 +44,9 @@
           "platform": "X/Twitter"
         },
         {
-          "title": "Communist Control Act",
+          "title": "Cedes",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Communist%20Control%20Act",
+          "url": "https://twitter.com/search?q=Cedes",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "phoenix suns",
-          "traffic": "10000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "marlo thomas",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "super bowl",
-          "traffic": "10000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "sydney sweeney 2026 streaming thriller",
+          "title": "home prices",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "nelly",
-          "traffic": "10000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "landman season 3 release date",
-          "traffic": "500",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "don lemon",
+          "title": "flash flood warning",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "super bowl halftime show 2027",
-          "traffic": "2000",
+          "title": "housing market",
+          "traffic": "100",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "new york times",
+          "title": "movie times",
           "traffic": "1000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "zac taylor",
-          "traffic": "1000",
+          "title": "jonesboro mayor donya sartor",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "torrie wilson",
+          "traffic": "200",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "tornado watch",
+          "traffic": "10000",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "belinda bencic",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "the twin netflix",
+          "traffic": "100",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "chiefs standings after week 16",
+          "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
