@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:26:47.444854+00:00",
+  "updatedAt": "2027-01-02T00:52:42.116953+00:00",
   "sources": {
     "fofa": {
       "status": "empty",
@@ -20,33 +20,33 @@
       "status": "ok",
       "items": [
         {
-          "title": "#CottonBowl",
+          "title": "#GoDawgs",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23CottonBowl",
+          "url": "https://twitter.com/search?q=%23GoDawgs",
           "platform": "X/Twitter"
         },
         {
-          "title": "#GoIrish",
+          "title": "#AEWDynamite",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23GoIrish",
+          "url": "https://twitter.com/search?q=%23AEWDynamite",
           "platform": "X/Twitter"
         },
         {
-          "title": "#PValley",
+          "title": "#BYUvsUGA",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=%23PValley",
+          "url": "https://twitter.com/search?q=%23BYUvsUGA",
           "platform": "X/Twitter"
         },
         {
-          "title": "Joe Tessitore",
+          "title": "US and Israel",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Joe%20Tessitore",
+          "url": "https://twitter.com/search?q=US%20and%20Israel",
           "platform": "X/Twitter"
         },
         {
-          "title": "Jaden Greathouse",
+          "title": "Rose Bowl",
           "metric": "Trend",
-          "url": "https://twitter.com/search?q=Jaden%20Greathouse",
+          "url": "https://twitter.com/search?q=Rose%20Bowl",
           "platform": "X/Twitter"
         }
       ],
@@ -56,53 +56,53 @@
       "status": "ok",
       "items": [
         {
-          "title": "bruins vs blackhawks",
-          "traffic": "2000",
+          "title": "cfp bracket",
+          "traffic": "50000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "the pitt season 3",
+          "title": "mavericks vs rockets",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "iowa vs mi state",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "jeff bezos ai workweek predictions",
+          "title": "where is the national championship game 2027",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "leeds vs everton",
-          "traffic": "2000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "brendan dassey",
-          "traffic": "1000",
-          "url": "https://trends.google.com/trending/rss?geo=US"
-        },
-        {
-          "title": "ndsu football",
+          "title": "college basketball games today",
           "traffic": "200",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "mcu r-rated film avengers doomsday",
-          "traffic": "1000",
+          "title": "michael j fox",
+          "traffic": "2000",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "spencer porath",
+          "title": "andys",
           "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         },
         {
-          "title": "generational tobacco ban",
-          "traffic": "2000",
+          "title": "uae",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "spider man movies",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "who is the gang of eight",
+          "traffic": "500",
+          "url": "https://trends.google.com/trending/rss?geo=US"
+        },
+        {
+          "title": "sidney crosby",
+          "traffic": "500",
           "url": "https://trends.google.com/trending/rss?geo=US"
         }
       ],
